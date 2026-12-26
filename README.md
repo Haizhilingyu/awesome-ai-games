@@ -2,7 +2,7 @@
 
 A public, human-readable collection of existing AI-assisted browser games, maintained by [Pewnio](https://pewnio.com).
 
-**692 game links** · **138 ChatGPT Sites links** · Updated 2026-12-27
+**697 game links** · **139 ChatGPT Sites links** · Updated 2026-12-27
 
 [Play on Pewnio](https://pewnio.com) · [Contribute a game](CONTRIBUTING.md) · [Suggest an addition](https://github.com/Haizhilingyu/awesome-ai-games/issues/new)
 
@@ -10,14 +10,14 @@ A public, human-readable collection of existing AI-assisted browser games, maint
 
 - [Puzzle and Board Games (72)](#puzzle-and-board-games)
 - [Arcade and Casual (61)](#arcade-and-casual)
-- [Action and Combat (99)](#action-and-combat)
+- [Action and Combat (100)](#action-and-combat)
 - [Adventure and RPG (49)](#adventure-and-rpg)
 - [Platformers and Parkour (20)](#platformers-and-parkour)
-- [Racing and Driving (95)](#racing-and-driving)
-- [Flight and Space (35)](#flight-and-space)
-- [Simulation and Management (72)](#simulation-and-management)
+- [Racing and Driving (96)](#racing-and-driving)
+- [Flight and Space (36)](#flight-and-space)
+- [Simulation and Management (73)](#simulation-and-management)
 - [Strategy and Defense (43)](#strategy-and-defense)
-- [Sports and Multiplayer (20)](#sports-and-multiplayer)
+- [Sports and Multiplayer (21)](#sports-and-multiplayer)
 - [Exploration and Sandbox (76)](#exploration-and-sandbox)
 - [Other Games (50)](#other-games)
 - [Sources and attribution](#sources-and-attribution)
@@ -225,6 +225,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Last Firewall](<https://gordensun.github.io/last-firewall/>) - Bullet-hell survival. Creator: Gorden Sun. AI: claude-opus-5.5. [AI evidence](<https://x.com/Gorden_Sun/status/2102941966556434610>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L774>)
 - [LAST LIGHT: MANHATTAN（曼哈顿日落丧尸）](<https://play-last-light.kumodeckreview.chatgpt.site>) - 射击. Creator: ノトフ. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://neongamewall.com/game/last-light-manhattan>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L694>) · [Additional source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L4441>)
 - [LASTFALL](<https://haruka-apps-games.itch.io/lastfall-3d-battle-royale-zombie-survival>) - Battle royale and zombie survival. Creator: haruka\_apps. AI: claude-opus-5.5. [AI evidence](<https://x.com/haruka_apps/status/2103047062090830090>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L369>)
+- [Ligne Morte Arcade](<https://ligne-morte-arcade.openai.chatgpt.site/>) - Arcade zombie survival game set in the Paris métro. Creator: Thomas Ricouard. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://x.com/Dimillian/status/2136350266886619543>) · [Source](<https://gameslop.live/games/ligne-morte-arcade/>)
 - [Lumenwake](<https://kevintngo.github.io/lumenwake/>) - Action RPG. Creator: Kevin Ngo. AI: claude-fable-5.2. [AI evidence](<https://x.com/kevin_t_ngo/status/2126132754849120655>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L4316>)
 - [LUNA — Crimson Requiem](<https://luna-crimson-requiem.ponsuke.chatgpt.site/>) - Side-scrolling action. Creator: ponsuke\_otowa. AI: gpt-6-astra. ChatGPT Sites. [AI evidence](<https://x.com/ponsuke_otowa/status/2096531744933425299>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L1410>)
 - [Mazen Zwin · 3D洞穴FPS](<https://www.mazenzwin.com/play>) - FPS. Creator: Mazen. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/MazenZwin/status/2133804440381448566>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L4274>)
@@ -427,6 +428,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [TIDAL RUSH — Paradise GP](<https://tidal-rush-paradise-gp.skirano.chatgpt.site/>) - Kart racer. Creator: skirano (shared by Alex Getman). AI: gpt-6-astra. ChatGPT Sites. [AI evidence](<https://x.com/alexgetmancom/status/2095598460921614825>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L1394>)
 - [Tidebloom Rally](<https://bench-portal.pages.dev/games/kart-astra-solo/>) - Kart racer. Creator: alesha-pro. AI: gpt-6-astra. [AI evidence](<https://x.com/superalesha/status/2099836448044175427>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L1557>)
 - [Toon Prix](<https://alexkli.github.io/toon-prix/>) - Racing. Creator: alexkli. AI: claude-fable-5.2. [AI evidence](<https://github.com/alexkli/toon-prix>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L9568>)
+- [TORKA RASANTE](<https://game.torka.fun/>) - Multiplayer circuit racing for up to eight drivers. Creator: Ancient-Accident-139. AI: Claude Opus 5.6. [AI evidence](<https://www.reddit.com/r/aigamedev/comments/1ytqa2q/my_browser_racing_game_made_with_claude_car/>) · [Source](<https://www.reddit.com/r/aigamedev/comments/1ytqa2q/my_browser_racing_game_made_with_claude_car/>)
 - [TORQ（设计工作室赛车）](<https://lab.37degr.ee/torq>) - 竞速. Creator: Puru. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/madebypuru/status/2132717293893198328>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L2282>)
 - [Tu Barrio Street Racing（自选街区）](<https://davidhurtadoai.github.io/tu-barrio-street-racing/>) - 竞速. Creator: David Hurt. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/dhtoran/status/2132729711939768725>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L2312>)
 - [TukTuk](<https://basemazab.github.io/tuktuk/>) - Driving. Creator: basemazab. AI: claude-fable-5.2. [AI evidence](<https://github.com/basemazab/tuktuk>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L9206>)
@@ -454,6 +456,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Driftwing](<https://kylebuildsai.github.io/driftwing/?seed=D27TEH>) - Flight. Creator: KyleBuildsAI. AI: claude-opus-5.5. [AI evidence](<https://github.com/KyleBuildsAI/driftwing>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L15>)
 - [Dusk Rotor](<https://last-light-arcade.2020124002.workers.dev/dusk-rotor/>) - Flight. Creator: LeeHongji. AI: claude-fable-5.2. [AI evidence](<https://github.com/LeeHongji/last-light-arcade>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L8840>)
 - [Echo Wing · 昨日僚机](<https://echo-wing-last-train.nimblehoneydew512.chatgpt.site/>) - 飞行. Creator: buffet63987417. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://x.com/buffet63987417/status/2134398001368223967>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L4859>)
+- [First Flight: 8-Bit](<https://firstcoingames.itch.io/first-flight-8-bit>) - Retro airplane arcade game with aircraft upgrades and an endless mode. Creator: firstcoingames. AI: Claude. [AI evidence](<https://www.reddit.com/r/ClaudeAI/comments/1yt5ihg/what_did_you_do_with_your_extra_christmas_usage/>) · [Source](<https://www.reddit.com/r/ClaudeAI/comments/1yt5ihg/what_did_you_do_with_your_extra_christmas_usage/>)
 - [Flyby（飞行游戏）](<https://flyby.rafalofficialyt.chatgpt.site/>) - 飞行. Creator: Rafa. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://x.com/RafaCrackYT/status/2133747003519652063>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L4054>)
 - [Galaxy Dive](<https://galaxy-dive.vercel.app/>) - Space. Creator: Marko Vineli. AI: claude-fable-5.2. [AI evidence](<https://x.com/handsher_NGU/status/2119910478025789655>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L9684>)
 - [Glider](<https://glider.game/>) - Paper-airplane flight sim. Creator: mrtwizzles. AI: gpt-6-astra. [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L1785>)
@@ -503,6 +506,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Gali Gali Market（市场模拟）](<https://gali-gali-market.vercel.app/>) - 模拟. Creator: Dennison. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/DennisonBertram/status/2131773351743926700>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L950>)
 - [Hakobi Algorithm](<https://tanuu5.github.io/hakobi-algorithm/>) - Logistics. Creator: tanuu5. AI: claude-opus-5.5. [AI evidence](<https://github.com/tanuu5/hakobi-algorithm>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L9430>)
 - [Hamster Colony](<https://kostikoneuro.github.io/astra-6-2-solo/5-hamsters/game/>) - Simulation. Creator: KostiKoNeuro. AI: gpt-6.2-astra. [AI evidence](<https://github.com/KostiKoNeuro/astra-6-2-solo>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L9088>)
+- [Helike](<https://helike.io/>) - Guide an evolving species from a single cell to a spacefaring civilization. Creator: Ok_Insurance_919. AI: Claude Code. [AI evidence](<https://www.reddit.com/r/ClaudeCode/comments/1ytysqy/played_spore_in_2008_and_got_tired_of_waiting_for/>) · [Source](<https://www.reddit.com/r/ClaudeCode/comments/1ytysqy/played_spore_in_2008_and_got_tired_of_waiting_for/>)
 - [Hydro（水模拟）](<https://patch.gg/blendi/hydro>) - 模拟. Creator: Blendi. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/BlendiByl/status/2131872051397062794>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L1845>)
 - [Joyce Pocket Cat（模拟刷推）](<https://joyce-pocket-cat.metricflare.chatgpt.site/>) - 模拟. Creator: Joyce\_💖. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://x.com/joyce24beats/status/2132019358495076491>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L1618>)
 - [Kitchen Rush](<https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/kitchen-rush.svg>) - Co-op cooking. Creator: OpenVGLab. AI: claude-opus-5.5. [AI evidence](<https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L592>)
@@ -618,6 +622,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Portal Heist](<https://spawn.co/@j/portal-heist/play>) - Multiplayer heist. Creator: jacob. AI: claude-opus-5.5. [AI evidence](<https://x.com/jsnnsa/status/2102862008467194151>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L663>)
 - [Ridgeline（单板滑雪）](<https://ridgeline.lol/>) - 体育. Creator: klöss. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/kloss_xyz/status/2132729783993946162>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L2103>)
 - [Robo Tennis](<https://sorrycc.github.io/fable-arcade/games/robot-tennis/>) - Tennis. Creator: sorrycc. AI: claude-fable-5.1. [AI evidence](<https://github.com/sorrycc/fable-arcade/tree/main/games/robot-tennis>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L8869>)
+- [Snow Day](<https://jessecorrington.com/games/snow-day/>) - Winter multiplayer games including snowball battles, sled races, and snowball rolling. Creator: Jesse Corrington. AI: Claude Opus 5.6. [AI evidence](<https://www.reddit.com/r/vibecoding/comments/1ytr2cc/i_made_a_3v3_tactical_snowball_shooter_for/>) · [Source](<https://www.reddit.com/r/vibecoding/comments/1ytr2cc/i_made_a_3v3_tactical_snowball_shooter_for/>)
 - [Spillway Run](<https://kostikoneuro.github.io/astra-6-2-solo/4-minigolf/game/>) - Mini golf. Creator: KostiKoNeuro. AI: gpt-6.2-astra. [AI evidence](<https://github.com/KostiKoNeuro/astra-6-2-solo>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L11315>)
 - [Stadium Elite — El Clásico](<https://stadium-elite.mindblown.ai/>) - 3d football/soccer. Creator: Mindblown. AI: gpt-6-astra. [AI evidence](<https://x.com/mindblown_ai/status/2097777996480577803>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L1700>)
 - [Sunbreak Skate Bay（3D 滑板）](<https://sunbreak-skate-bay.toastydish.chatgpt.site>) - 体育. Creator: toastydish. AI: GPT-6.3 Astra. ChatGPT Sites. [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L581>)
