@@ -1,35 +1,44 @@
 # Awesome AI Games
 
-A curated directory of playable games created with the help of AI, maintained by [Pewnio](https://pewnio.com).
+A public discovery catalog of existing AI-assisted browser games, maintained by [Pewnio](https://pewnio.com).
 
-**[Play and discover AI games on Pewnio](https://pewnio.com)**
+**[Play games on Pewnio](https://pewnio.com)** · **[Browse the game dataset](games.json)** · **[Submit a game](https://github.com/Haizhilingyu/awesome-ai-games/issues/new)**
 
 ## Game collection
 
-Browse the verified game catalog in [games.json](games.json). The catalog starts empty while we review submissions and discover publicly released games. Publicly discovered games awaiting an independent playtest are listed in [candidates.json](candidates.json). A successful HTTP check is not proof that a game runs, nor is a permissive iframe header permission to embed. The site should select only reviewed entries in `games.json`; candidates are a review queue, not ready-to-publish games.
+`games.json` is the single catalog for collecting and discovering publicly released AI games. Publishers, editors and other developers can select games from it. Inclusion is a discovery record, not an endorsement or an approval for the game to appear on Pewnio.
 
-Games will be organized by genre: puzzle, arcade, action, strategy, adventure, simulation, multiplayer, and other.
+The initial import contains 679 distinct direct game URLs from public source directories and creator posts (including 133 ChatGPT Sites game URLs). This snapshot is not a comprehensive list of all AI games.
 
-## How games are selected
+- `catalog_status: discovered` means a game was found in a public source, and may still need verification.
+- `playtest: not_tested` means Pewnio has not independently played it.
+- `embed_permission: unknown` means the creator's permission has not been verified. Do not embed it on that basis.
+- HTTP checks, independent playtests and embedding permissions are separate fields. Unknown metadata stays null or unknown, rather than guessed.
+- The original source URL, creator attribution where available, AI model/source evidence and genre/tags are recorded for downstream selection.
 
-- Publicly available and playable in a web browser, preferably free and without an account.
-- Created with AI assistance, supported by the creator's statement or other public evidence.
-- A working original play URL, with creator attribution and source information when available.
-- No unauthorized mirrors, copied game assets, deceptive redirects, or malware.
-- Direct links are preferred; embedding or redistribution requires appropriate permission.
+## Sources
 
-Pewnio selects games from this repository for its public directory. Inclusion in this repository does not guarantee a featured placement on Pewnio.
+- [Awesome GPT-6.3 Astra Games](https://github.com/momozi1996/awesome-gpt-6.3-astra-games) — community discovery list.
+- [Frontier Games](https://github.com/theolundqvist/frontier-games) — public browser-game listings and creator evidence.
+- Creator announcements, public ChatGPT Sites game links, and other public AI game directories.
+
+This catalog records factual metadata and links. It does not clone the source directories' descriptions, game code, artwork or screenshots. All original games and assets belong to their respective rights holders.
+
+## How games are collected
+
+- An existing game that has a publicly listed browser play URL and evidence of AI-assisted creation.
+- Prefer direct original play URLs with creator attribution. Deduplicate aliases and tracking links when possible.
+- Exclude unrelated resources, source-code-only entries, download-only products and obvious non-game demonstrations.
+- Independent gameplay and commercial embedding rights are checked separately before listing a game on Pewnio.
 
 ## Submit a game
 
-[Open an issue](https://github.com/Haizhilingyu/awesome-ai-games/issues/new) or submit a pull request adding an entry to `games.json`.
-
-Include the game title, public play URL, creator, genre, short original description, AI creation evidence, and source link. If the game can be embedded, include evidence of the creator's permission or an applicable license. Do not submit private, unpublished, or unauthorized material.
+[Open an issue](https://github.com/Haizhilingyu/awesome-ai-games/issues/new) or submit a pull request adding an entry to `games.json`. Include the game title, public play URL, creator, genre, original short description if available, evidence of AI-assisted creation, source link and any applicable embedding permission. Do not submit private, unpublished, or unauthorized material.
 
 ## Catalog format
 
-Each verified entry uses a stable unique `id`, `title`, `play_url`, `creator`, `genre`, `description`, `ai_evidence_url`, `source_url`, `verified_at` (YYYY-MM-DD), and `embed_permission` (permitted, prohibited, or unknown). Only permitted games should be embedded.
+Each entry has a stable unique `id`, `title`, `play_url`, `creator`, `genre`, optional `description`, `ai_evidence_url`, `source_url`, `catalog_status`, `playtest`, `verified_at`, and `embed_permission` (`permitted`, `prohibited`, or `unknown`). Preserve these fields when contributing. The selected games for publication should be reviewed by the destination site first.
 
 ## Attribution
 
-Games belong to their respective creators. This repository catalogs and links to games; it does not claim ownership of their code or assets.
+Games belong to their creators. This repository links to games; it does not claim ownership, grant distribution rights, or host their files.
