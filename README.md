@@ -2,7 +2,7 @@
 
 A public, human-readable collection of existing AI-assisted browser games, maintained by [Pewnio](https://pewnio.com).
 
-**681 game links** · **135 ChatGPT Sites links** · Updated 2026-12-26
+**686 game links** · **136 ChatGPT Sites links** · Updated 2026-12-26
 
 [Play on Pewnio](https://pewnio.com) · [Contribute a game](CONTRIBUTING.md) · [Suggest an addition](https://github.com/Haizhilingyu/awesome-ai-games/issues/new)
 
@@ -10,14 +10,14 @@ A public, human-readable collection of existing AI-assisted browser games, maint
 
 - [Puzzle and Board Games (71)](#puzzle-and-board-games)
 - [Arcade and Casual (61)](#arcade-and-casual)
-- [Action and Combat (95)](#action-and-combat)
-- [Adventure and RPG (48)](#adventure-and-rpg)
+- [Action and Combat (98)](#action-and-combat)
+- [Adventure and RPG (49)](#adventure-and-rpg)
 - [Platformers and Parkour (20)](#platformers-and-parkour)
 - [Racing and Driving (94)](#racing-and-driving)
 - [Flight and Space (34)](#flight-and-space)
 - [Simulation and Management (70)](#simulation-and-management)
 - [Strategy and Defense (43)](#strategy-and-defense)
-- [Sports and Multiplayer (19)](#sports-and-multiplayer)
+- [Sports and Multiplayer (20)](#sports-and-multiplayer)
 - [Exploration and Sandbox (76)](#exploration-and-sandbox)
 - [Other Games (50)](#other-games)
 - [Sources and attribution](#sources-and-attribution)
@@ -246,12 +246,15 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Sublevel 07](<https://wquguru.github.io/fable52-fps-repro/demos/04-fps/>) - Action. Creator: WquGuru. AI: claude-fable-5.2. [AI evidence](<https://x.com/wquguru/status/2120383332722905400>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L11800>)
 - [Sunbreak Ultra](<https://sunbreak-arcade.jay-2fd.workers.dev/ultra/>) - Action. Creator: Jay Owen. AI: gpt-6.3-astra. [AI evidence](<https://x.com/owendesign/status/2131575410236465263>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L5027>)
 - [Swing City / 2.5D（蛛丝摆荡）](<https://swing.earthtojake.com/>) - 动作. Creator: Jake Fitzgerald. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/earthtojake/status/2131870709098107222>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L736>)
+- [Techbro Kombat](<https://www.astrocade.com/play/techbro-kombat>) - Satirical three-dimensional browser fighter. Creator: Astrocade. AI: GPT-6.3 Astra, Astrocade MCP (creator-reported). URL checked (HTTP 200); not playtested. [AI evidence](<https://x.com/PlayAstrocade/status/2135811824109166625>) · [Source](<https://aigame.news/en/games/techbro-kombat>)
 - [Ten Forms](<https://zhgarylu.github.io/everyday-game/wushu/>) - Beat ’em up. Creator: zhgarylu. AI: claude-fable-5.2. [AI evidence](<https://github.com/zhgarylu/everyday-game>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L8615>)
 - [Terrabrowser](<https://terrabrowser.vercel.app>) - Sandbox action-adventure. Creator: Wimmboo2. AI: claude-opus-5.5. [AI evidence](<https://github.com/Wimmboo2/Terrabrowser>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L436>)
 - [The Crownless](<https://www.spawn.co/@izkimar/the-crownless/play>) - Action roguelike. Creator: Izkimar. AI: gpt-6-astra. [AI evidence](<https://x.com/Izkimar/status/2100753871903855095>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L1642>)
 - [The Final Boss](<https://sael.net/final-boss>) - Boss fight. Creator: Ryan Sael. AI: claude-opus-5.5. [AI evidence](<https://x.com/RyanSael/status/2102970980398489940>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L792>)
 - [The Last Warmth（丧尸生存）](<https://the-last-warmth.vercel.app/>) - 丧尸. Creator: sam otto. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/sam240043/status/2133705986766442964>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L4112>)
 - [The Sunshard](<https://mindblown.ai/games/the-sunshard>) - Voxel action rpg. Creator: Mindblown / @mind\](https://mindblown.ai/@mind) · \[Mindblown\](https://mindblown.ai/) · \[X. AI: gpt-6-astra. [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L1773>)
+- [Thin Air / Half Breath](<https://half-breath.kviskr.workers.dev/>) - First-person alpine action story with climbing and skiing; the shared game page also includes Half Breath. Creator: MrAndy. AI: Claude Opus 5.6 (creator-reported). URL checked (HTTP 200); not playtested. [AI evidence](<https://x.com/mrandy/status/2136505575416492532>) · [Source](<https://aigame.news/en/games/thin-air>)
+- [TORDAM](<https://tordam.pages.dev/bu7cxgtbff4g/>) - Three-versus-three point-capture browser game; keyboard and mouse. Creator: Higgsfield AI. AI: Claude Opus 5.6, Higgsfield MCP (creator-reported). URL checked (HTTP 200); not playtested. [AI evidence](<https://x.com/higgsfield_ai/status/2136174087902748699>) · [Source](<https://aigame.news/en/games/tordam>)
 - [Undead（丧尸回合生存）](<https://undead.vishalmenda.com/>) - 丧尸. Creator: vishalmenda189. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/vishalmenda189/status/2134546891400704464>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L4418>)
 - [Universe Duel](<https://universe-duel.vercel.app>) - Robot combat. Creator: ハヤシモン｜AI × 個人開発. AI: gpt-6-astra. [AI evidence](<https://x.com/hayashimon1/status/2096255665778069957>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L1190>)
 - [Veilfall: The Hollow War](<https://agentgames.dev/play/veilfall>) - Action MOBA. Creator: aronewshop. AI: gpt-6-astra. [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L2828>)
@@ -285,6 +288,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Hidden Lagoons](<https://hidden-lagoons.netlify.app/>) - Adventure. Creator: Aurelien. AI: claude-opus-5.5. [AI evidence](<https://x.com/Aurelien_Gz/status/2103506302693450100>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L12108>)
 - [Hollow Crown](<https://rehan-remade.github.io/hollow-crown/>) - Adventure. Creator: Rehan Sheikh. AI: claude-opus-5.5. [AI evidence](<https://x.com/rehan_shei/status/2103755997533839416>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L6648>)
 - [HOLLOW WAKE 2.0（科幻生存恐怖）](<https://hollow-wake.tokengremlin.chatgpt.site/>) - 恐怖. Creator: Token Gremlin. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://x.com/TokenGremlin/status/2132350678731215344>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L708>)
+- [Kereta Malam](<https://kereta-malam-2336.airyoasis16384.chatgpt.site/>) - Horror adventure on a late-night commuter train in Jakarta. Creator: AlleyBoss (gilang lubis). AI: GPT-6.3 Astra (gameplay), Claude Opus 5.6 (some art) (creator-reported). ChatGPT Sites. URL checked (HTTP 200); not playtested. [AI evidence](<https://x.com/AlleyBo55/status/2136683494806065374>) · [Source](<https://aigame.news/en/games/kereta-malam>)
 - [Last Signal（科幻恐怖）](<https://www.playdrop.ai/@olivier/last-signal>) - 恐怖. Creator: Olivier Michon. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/oliviermichon/status/2133416328773996893>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L3950>)
 - [Last Train 03:17](<https://tomlee2013.github.io/last-train-0317/>) - Survival. Creator: Lix. AI: gpt-6.3-astra. [AI evidence](<https://x.com/lixf888/status/2132047471564206338>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L12919>)
 - [Looking Busy](<https://zhgarylu.github.io/everyday-game/moyu/>) - Stealth. Creator: zhgarylu. AI: claude-fable-5.2. [AI evidence](<https://github.com/zhgarylu/everyday-game>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L8755>)
@@ -597,6 +601,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Balote](<https://pixelplays.games/balote/>) - Bocce. Creator: Amir Mushich. AI: claude-opus-5.5. [AI evidence](<https://x.com/AmirMushich/status/2116509069477621819>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L11341>)
 - [Bicycle Kicks（4v4街机足球）](<https://bicycle-kicks-e179jl.uat.rive.to/>) - 足球. Creator: Guido Rosso. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/guidorosso/status/2133612583173423566>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L4259>)
 - [Breakline](<https://breakline-speedball.openai.chatgpt.site/>) - First-person five-a-side speedball; browser WebGPU required. Creator: Justin Ankrom. AI: Astra 6.3 (creator-reported). ChatGPT Sites. URL checked (HTTP 200); not playtested. [AI evidence](<https://x.com/jankrom123/status/2136607035428839619>) · [Source](<https://aigame.news/en/games/breakline>)
+- [Downhill SF](<https://downhill-sf.pages.dev/>) - Downhill skateboarding through a 3D San Francisco streetscape. Creator: Higgsfield AI. AI: Claude Opus 5.6, Higgsfield MCP (creator-reported). URL checked (HTTP 200); not playtested. [AI evidence](<https://x.com/higgsfield_ai/status/2136478641848463818>) · [Source](<https://aigame.news/en/games/downhill-sf>)
 - [Galaxy Arena (AMAR.IO)](<https://onehundredapps.github.io/amar.io/>) - 3D multiplayer .io. Creator: onehundredapps. AI: claude-opus-5.5. [AI evidence](<https://github.com/onehundredapps/amar.io>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L463>)
 - [Gimnasia La Plata球场漫游](<https://tribunatripera.com/estadio>) - 体育. Creator: S૯ცค. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/sebastia_me/status/2132586889399996751>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L2735>)
 - [Liveblocks多人游戏](<https://liveblocks.io/examples/transport-game/nextjs-transport-game/preview?dub_id=0LbQPgV32izFpeC0>) - 联机. Creator: Chris Nicholas. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/ctnicholasdev/status/2133212898059301289>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L3319>)
