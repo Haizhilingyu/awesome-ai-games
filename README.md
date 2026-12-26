@@ -2,20 +2,20 @@
 
 A public, human-readable collection of existing AI-assisted browser games, maintained by [Pewnio](https://pewnio.com).
 
-**686 game links** · **136 ChatGPT Sites links** · Updated 2026-12-26
+**692 game links** · **138 ChatGPT Sites links** · Updated 2026-12-27
 
 [Play on Pewnio](https://pewnio.com) · [Contribute a game](CONTRIBUTING.md) · [Suggest an addition](https://github.com/Haizhilingyu/awesome-ai-games/issues/new)
 
 ## Contents
 
-- [Puzzle and Board Games (71)](#puzzle-and-board-games)
+- [Puzzle and Board Games (72)](#puzzle-and-board-games)
 - [Arcade and Casual (61)](#arcade-and-casual)
-- [Action and Combat (98)](#action-and-combat)
+- [Action and Combat (99)](#action-and-combat)
 - [Adventure and RPG (49)](#adventure-and-rpg)
 - [Platformers and Parkour (20)](#platformers-and-parkour)
-- [Racing and Driving (94)](#racing-and-driving)
-- [Flight and Space (34)](#flight-and-space)
-- [Simulation and Management (70)](#simulation-and-management)
+- [Racing and Driving (95)](#racing-and-driving)
+- [Flight and Space (35)](#flight-and-space)
+- [Simulation and Management (72)](#simulation-and-management)
 - [Strategy and Defense (43)](#strategy-and-defense)
 - [Sports and Multiplayer (20)](#sports-and-multiplayer)
 - [Exploration and Sandbox (76)](#exploration-and-sandbox)
@@ -51,6 +51,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [GeoPin](<https://playgeopin.netlify.app/>) - Geography. Creator: DreW. AI: claude-fable-5.2. [AI evidence](<https://x.com/devteamdrew/status/2128545012103418067>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L4348>)
 - [Grandmaster’s Study](<https://miaai-lab.github.io/Claude-Opus-5.5-100-HTML-Files/070-chess-study.html>) - Chess. Creator: MiaAI-Lab. AI: claude-opus-5.5. [AI evidence](<https://github.com/MiaAI-Lab/Claude-Opus-5.5-100-HTML-Files>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L11593>)
 - [Hollow Resonance](<https://hollow-resonance.shinada.chatgpt.site/>) - Puzzle platformer. Creator: ダ・ダ・恐山　そういう人もいる2巻. AI: gpt-6-astra. ChatGPT Sites. [AI evidence](<https://x.com/d_d_osorezan/status/2096390251656933779>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L13409>)
+- [Kestrel](<https://kestrel.gg/>) - Daily crosswords with solo racing and shared-grid co-op. Creator: epanastasi. AI: Claude. [AI evidence](<https://news.ycombinator.com/item?id=51041004>) · [Source](<https://missumai.com/p/kestrel>)
 - [Keyflow](<https://keyfloow.netlify.app/>) - Typing. Creator: Hassan Horbane. AI: gpt-6.3-astra. [AI evidence](<https://x.com/hassanhorbane/status/2131917626687336501>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L12935>)
 - [Knight: A Study in Movement](<https://miaai-lab.github.io/GPT-6-Astra-100-HTML-Files/066-knights-tour.html>) - Puzzle. Creator: MiaAI-Lab. AI: gpt-6-astra. [AI evidence](<https://github.com/MiaAI-Lab/GPT-6-Astra-100-HTML-Files>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L11619>)
 - [Labyrinthos](<https://miaai-lab.github.io/Claude-Opus-5.5-100-HTML-Files/033-stone-labyrinth.html>) - Maze. Creator: MiaAI-Lab. AI: claude-opus-5.5. [AI evidence](<https://github.com/MiaAI-Lab/Claude-Opus-5.5-100-HTML-Files>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L11567>)
@@ -180,6 +181,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Black Door](<https://green-workshop.github.io/black-door/>) - Team action. Creator: green-workshop. AI: claude-fable-5.2. [AI evidence](<https://github.com/green-workshop/black-door>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L9362>)
 - [Black Mass](<https://black-mass-survivor.openai.chatgpt.site/>) - Action. Creator: Thomas Ricouard. AI: gpt-6.2-astra. ChatGPT Sites. [AI evidence](<https://x.com/Dimillian/status/2122920777276162489>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L7997>)
 - [BLACK RAIN: Requiem（丧尸围城射击）](<https://blackrain-last-district-7gz.tokengremlin.chatgpt.site>) - 射击. Creator: Token Gremlin. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://x.com/TokenGremlin/status/2131546330287784256>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L156>) · [Additional source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L6570>)
+- [BLACKVANE](<https://blackvanestudio.com/blackvane/>) - Solo and co-op fantasy boss battles. Creator: Korivash. AI: Claude Opus 5.6. [AI evidence](<https://x.com/Korivash/status/2136302371328147540>) · [Source](<https://gameslop.live/games/blackvane/>)
 - [BLACKWATER · Silent Harbor](<https://blackwater-roan.vercel.app/>) - Tactical fps. Creator: hiraeth. AI: gpt-6-astra. [AI evidence](<https://x.com/WoahWurdz/status/2095958882732355908>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L1625>)
 - [Blades at the Bell Tower](<https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game22/index.html>) - Dueling. Creator: shioa2006-game. AI: claude-opus-5.5. [AI evidence](<https://github.com/shioa2006-game/ONE_PROMPT_WORLDS>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L8363>)
 - [Blameless](<https://blameless.petruha.ge/>) - Action. Creator: Petyok. AI: claude-fable-5.2. [AI evidence](<https://github.com/Petyok/blameless>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L11742>)
@@ -374,6 +376,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Harbor Lights Grand Prix](<https://tetriss22.github.io/harbor-gp/>) - Race simulation. Creator: Tetriss. AI: claude-fable-5.2. [AI evidence](<https://x.com/Tetriss112/status/2120946576663134308>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L6347>)
 - [Hoverslam](<https://hoverslam.xyz/>) - Stunts. Creator: Milind S. AI: claude-opus-5.5. [AI evidence](<https://x.com/milindlabs/status/2111201458708504760>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L12443>)
 - [Ikorodu Garage（拉各斯自由驾驶）](<https://ikorodu-garage.pages.dev>) - 驾驶. AI: GPT-6.3 Astra. [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L618>)
+- [Ironclod: Night Dirt Series](<https://ironclod.space.fast/>) - Monster truck dirt-track racer with six vehicles. Creator: John Siwicki. AI: Claude Opus 5.6. [AI evidence](<https://x.com/siwicadilly/status/2136801648127143999>) · [Source](<https://missumai.com/p/ironclod>)
 - [Jozi Rush（南非出租车大战）](<https://jozi-rush-by-thami.thami.chatgpt.site>) - 驾驶. Creator: thami. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://x.com/thami_tsa/status/2131589720597807214>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L502>)
 - [JUNK RUN](<https://junk-run.pages.dev/>) - Vehicle-building downhill racer. Creator: TheLabGuy. AI: gpt-6-astra. [AI evidence](<https://x.com/hermesailab/status/2097508053901840850>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L1848>)
 - [Kâğıt Kart: Pop-Up Racers](<https://burakerdemci.com/kagit-kart/>) - Racing. Creator: BurakErdemci. AI: claude-opus-5.5. [AI evidence](<https://github.com/BurakErdemci/kagit-kart>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L10964>)
@@ -464,6 +467,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Paper Plane](<https://paperplane.varunest.com/>) - Gliding. Creator: Varun. AI: claude-opus-5.5. [AI evidence](<https://x.com/varunest/status/2128700985010954388>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L4995>)
 - [Patrol: Autumn Flight](<https://patrol-autumn-flight.pages.dev/>) - Flight. Creator: dragon. AI: gpt-6.3-astra. [AI evidence](<https://x.com/dragono64v/status/2131658169990746173>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L6618>)
 - [Pocket Universe](<https://sharminmz.github.io/pocket-universe/>) - Space. Creator: Sharmin Mojtahedzadeh. AI: claude-fable-5.2. [AI evidence](<https://github.com/sharminmz/pocket-universe>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L11672>)
+- [Razorline](<https://razorline.openai.chatgpt.site/>) - Five-course wingsuit racing game. Creator: Justin Ankrom. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://x.com/jankrom123/status/2135896120991654164>) · [Source](<https://gameslop.live/games/razorline/>)
 - [Runway 26 · F/A-18 Hornet飞行模拟](<https://runway-26-hornet.jlo357628.chatgpt.site/>) - 飞行. Creator: dumpling\_sol. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://x.com/dumpling_sol/status/2134121909222621573>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L4932>)
 - [Santa Express: Chimney Panic!](<https://thestringtheories.github.io/Santa-Game/>) - Flying. Creator: thestringtheories. AI: gpt-6.2-astra. [AI evidence](<https://github.com/thestringtheories/Santa-Game>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L9167>)
 - [Scrapjaw（兽人太空射击）](<https://scrapjaw.vercel.app/>) - 飞行. Creator: Vib3Coded. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/vib3coded/status/2133669351354147004>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L4010>)
@@ -479,6 +483,8 @@ This is a discovery collection, not a verified publishing queue. Most links have
 
 ## Simulation and Management
 
+- [Adler](<https://hakobu.gitlab.io/adler/>) - Eagle life simulator with flight and family progression. Creator: David Müller and Daniel. AI: Claude Opus 5.6. [AI evidence](<https://x.com/dav1d55/status/2136796575259066388>) · [Source](<https://missumai.com/p/adler>)
+- [Beat the Jam!](<https://seven-vs-traffic.geunyangna.chatgpt.site/>) - Traffic-flow simulation in which the player adjusts one car's speed. ChatGPT Sites. [AI evidence](<https://seven-vs-traffic.geunyangna.chatgpt.site/>) · [Source](<https://foundplay.io/games/beat-the-jam>)
 - [Bench（维修店经营）](<https://bench-gg.netlify.app/>) - 经营. Creator: tjelailah. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/tjelailah/status/2134289618405384359>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L4361>)
 - [Cloud Lab](<https://cloud-lab-lovis.vercel.app/>) - Weather. Creator: Lovis Odin. AI: gpt-6.3-astra. [AI evidence](<https://x.com/OdinLovis/status/2131825651758125216>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L9967>)
 - [Coastal Impact](<https://cryptopiy.github.io/Claude-Fable-5.1-AI-Games/games/03-tsunami-simulator/dist/>) - Flood simulation. Creator: Cryptopiy. AI: claude-fable-5.1. [AI evidence](<https://github.com/Cryptopiy/Claude-Fable-5.1-AI-Games>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L11658>)
@@ -757,6 +763,9 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Frontier Games](https://github.com/theolundqvist/frontier-games) - Browser game discovery and creator evidence.
 - [Neon Gamewall](https://neongamewall.com/) - Public creator-attributed browser game coverage.
 - [AI Game News](https://aigame.news/en) - Public game discovery and creator AI disclosures.
+- [Foundplay](https://foundplay.io/) - Public browser game discovery and original source links.
+- [MissumAI](https://missumai.com/new) - Creator-attributed AI-built projects.
+- [GameSlop](https://gameslop.live/ai-games/) - Playable game and creator-post discovery.
 - Public creator announcements and independently available game directories.
 
 The list records factual titles, URLs, reported categories and creator attribution; it does not reproduce game source code, screenshots, assets or directory descriptions. Original works belong to their rights holders. The Awesome badge denotes the list format, not acceptance into the main Awesome project.
