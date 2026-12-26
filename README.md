@@ -2,7 +2,7 @@
 
 A public, human-readable collection of existing AI-assisted browser games, maintained by [Pewnio](https://pewnio.com).
 
-**679 game links** · **133 ChatGPT Sites links** · Updated 2026-12-26
+**681 game links** · **135 ChatGPT Sites links** · Updated 2026-12-26
 
 [Play on Pewnio](https://pewnio.com) · [Contribute a game](CONTRIBUTING.md) · [Suggest an addition](https://github.com/Haizhilingyu/awesome-ai-games/issues/new)
 
@@ -13,11 +13,11 @@ A public, human-readable collection of existing AI-assisted browser games, maint
 - [Action and Combat (95)](#action-and-combat)
 - [Adventure and RPG (48)](#adventure-and-rpg)
 - [Platformers and Parkour (20)](#platformers-and-parkour)
-- [Racing and Driving (93)](#racing-and-driving)
+- [Racing and Driving (94)](#racing-and-driving)
 - [Flight and Space (34)](#flight-and-space)
 - [Simulation and Management (70)](#simulation-and-management)
 - [Strategy and Defense (43)](#strategy-and-defense)
-- [Sports and Multiplayer (18)](#sports-and-multiplayer)
+- [Sports and Multiplayer (19)](#sports-and-multiplayer)
 - [Exploration and Sandbox (76)](#exploration-and-sandbox)
 - [Other Games (50)](#other-games)
 - [Sources and attribution](#sources-and-attribution)
@@ -374,6 +374,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [JUNK RUN](<https://junk-run.pages.dev/>) - Vehicle-building downhill racer. Creator: TheLabGuy. AI: gpt-6-astra. [AI evidence](<https://x.com/hermesailab/status/2097508053901840850>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L1848>)
 - [Kâğıt Kart: Pop-Up Racers](<https://burakerdemci.com/kagit-kart/>) - Racing. Creator: BurakErdemci. AI: claude-opus-5.5. [AI evidence](<https://github.com/BurakErdemci/kagit-kart>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L10964>)
 - [Kathmandu（加德满都驾驶）](<https://safa-temp.vercel.app/>) - 驾驶. Creator: Saksham Kandel. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/thesaks_/status/2133164353738416393>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L3553>)
+- [Keyaki](<https://keyaki-drive.white-civet-0971.chatgpt.site/>) - Free-roam city driving with changeable weather. Creator: Morax Hub. AI: Claude Opus 5.6, Hi3D (creator-reported). ChatGPT Sites. URL checked (HTTP 200); not playtested. [AI evidence](<https://x.com/Morax_Hub/status/2136420054765903876>) · [Source](<https://neongamewall.com/game/keyaki>)
 - [Knee Down](<https://last-light-arcade.2020124002.workers.dev/knee-down/>) - Racing. Creator: LeeHongji. AI: claude-fable-5.2. [AI evidence](<https://github.com/LeeHongji/last-light-arcade>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L8826>)
 - [Long Way Home · Hooghly（家乡驾驶）](<https://long-way-home-hooghly.trueoatmeal256.chatgpt.site/>) - 驾驶. Creator: ankan\_coder. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://x.com/ankan_coder/status/2134518261878530411>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L4432>)
 - [Low Sun 3.0（撞车竞速）](<https://low-sun-five.vercel.app/>) - 竞速. Creator: Lovis Odin. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/OdinLovis/status/2132738320530919862>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L1983>)
@@ -595,6 +596,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 
 - [Balote](<https://pixelplays.games/balote/>) - Bocce. Creator: Amir Mushich. AI: claude-opus-5.5. [AI evidence](<https://x.com/AmirMushich/status/2116509069477621819>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L11341>)
 - [Bicycle Kicks（4v4街机足球）](<https://bicycle-kicks-e179jl.uat.rive.to/>) - 足球. Creator: Guido Rosso. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/guidorosso/status/2133612583173423566>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L4259>)
+- [Breakline](<https://breakline-speedball.openai.chatgpt.site/>) - First-person five-a-side speedball; browser WebGPU required. Creator: Justin Ankrom. AI: Astra 6.3 (creator-reported). ChatGPT Sites. URL checked (HTTP 200); not playtested. [AI evidence](<https://x.com/jankrom123/status/2136607035428839619>) · [Source](<https://aigame.news/en/games/breakline>)
 - [Galaxy Arena (AMAR.IO)](<https://onehundredapps.github.io/amar.io/>) - 3D multiplayer .io. Creator: onehundredapps. AI: claude-opus-5.5. [AI evidence](<https://github.com/onehundredapps/amar.io>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L463>)
 - [Gimnasia La Plata球场漫游](<https://tribunatripera.com/estadio>) - 体育. Creator: S૯ცค. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/sebastia_me/status/2132586889399996751>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L2735>)
 - [Liveblocks多人游戏](<https://liveblocks.io/examples/transport-game/nextjs-transport-game/preview?dub_id=0LbQPgV32izFpeC0>) - 联机. Creator: Chris Nicholas. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/ctnicholasdev/status/2133212898059301289>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L3319>)
@@ -748,6 +750,8 @@ This is a discovery collection, not a verified publishing queue. Most links have
 
 - [Awesome GPT-6.3 Astra Games](https://github.com/momozi1996/awesome-gpt-6.3-astra-games) - Community listings of AI experiments and games.
 - [Frontier Games](https://github.com/theolundqvist/frontier-games) - Browser game discovery and creator evidence.
+- [Neon Gamewall](https://neongamewall.com/) - Public creator-attributed browser game coverage.
+- [AI Game News](https://aigame.news/en) - Public game discovery and creator AI disclosures.
 - Public creator announcements and independently available game directories.
 
 The list records factual titles, URLs, reported categories and creator attribution; it does not reproduce game source code, screenshots, assets or directory descriptions. Original works belong to their rights holders. The Awesome badge denotes the list format, not acceptance into the main Awesome project.
