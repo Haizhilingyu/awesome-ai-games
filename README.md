@@ -6,7 +6,7 @@ A curated directory of playable games created with the help of AI, maintained by
 
 ## Game collection
 
-Browse the verified game catalog in [games.json](games.json). The catalog starts empty while we review submissions and discover publicly released games.
+Browse the verified game catalog in [games.json](games.json). The catalog starts empty while we review submissions and discover publicly released games. Publicly discovered games awaiting an independent playtest are listed in [candidates.json](candidates.json). A successful HTTP check is not proof that a game runs, nor is a permissive iframe header permission to embed. The site should select only reviewed entries in `games.json`; candidates are a review queue, not ready-to-publish games.
 
 Games will be organized by genre: puzzle, arcade, action, strategy, adventure, simulation, multiplayer, and other.
 
