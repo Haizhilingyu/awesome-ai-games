@@ -2,23 +2,23 @@
 
 A public, human-readable collection of existing AI-assisted browser games, maintained by [Pewnio](https://pewnio.com).
 
-**729 game links** · **148 ChatGPT Sites links** · Updated 2026-12-27
+**737 game links** · **151 ChatGPT Sites links** · Updated 2026-12-27
 
 [Play on Pewnio](https://pewnio.com) · [Contribute a game](CONTRIBUTING.md) · [Suggest an addition](https://github.com/Haizhilingyu/awesome-ai-games/issues/new)
 
 ## Contents
 
-- [Puzzle and Board Games (76)](#puzzle-and-board-games)
+- [Puzzle and Board Games (78)](#puzzle-and-board-games)
 - [Arcade and Casual (63)](#arcade-and-casual)
 - [Action and Combat (103)](#action-and-combat)
-- [Adventure and RPG (54)](#adventure-and-rpg)
+- [Adventure and RPG (56)](#adventure-and-rpg)
 - [Platformers and Parkour (20)](#platformers-and-parkour)
 - [Racing and Driving (99)](#racing-and-driving)
 - [Flight and Space (38)](#flight-and-space)
-- [Simulation and Management (78)](#simulation-and-management)
+- [Simulation and Management (80)](#simulation-and-management)
 - [Strategy and Defense (45)](#strategy-and-defense)
-- [Sports and Multiplayer (24)](#sports-and-multiplayer)
-- [Exploration and Sandbox (79)](#exploration-and-sandbox)
+- [Sports and Multiplayer (25)](#sports-and-multiplayer)
+- [Exploration and Sandbox (80)](#exploration-and-sandbox)
 - [Other Games (50)](#other-games)
 - [Sources and attribution](#sources-and-attribution)
 - [Contributing](#contributing)
@@ -89,6 +89,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Rufus Crush](<https://bhoult.github.io/phone-games/rufus-crush/>) - Matching. Creator: bhoult. AI: claude-fable-5.2. [AI evidence](<https://github.com/bhoult/phone-games>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L9141>)
 - [Rush Hour Metro](<https://zhgarylu.github.io/everyday-game/metro/>) - Puzzle. Creator: zhgarylu. AI: claude-fable-5.2. [AI evidence](<https://github.com/zhgarylu/everyday-game>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L8741>)
 - [Serbian for Philosophers](<https://malgorzatapiotrowska-art.github.io/advent-of-slop-08-learning-languages/>) - Quiz. Creator: malgorzatapiotrowska-art. AI: claude-opus-5.5. [AI evidence](<https://github.com/malgorzatapiotrowska-art/advent-of-slop-08-learning-languages>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L11302>)
+- [Shadowwright](<https://shadowwright-moonkeep.augustinepsych.chatgpt.site/>) - Lantern-and-shadow puzzles in a flooded nighttime town. Creator: A J. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://astra-games.ycombinator.com/g/shadowwright-23s>) · [Source](<https://astra-games.ycombinator.com/g/shadowwright-23s>)
 - [Spanworks（桥梁建造）](<https://spanworks.vercel.app/>) - 解谜. Creator: Klaus. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/askKlaus/status/2132389998959681544>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L1262>)
 - [Sporelight Forest](<https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game/index.html>) - Physics puzzle. Creator: shioa2006-game. AI: claude-fable-5.2. [AI evidence](<https://github.com/shioa2006-game/ONE_PROMPT_WORLDS>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L8069>)
 - [SQL Boss Battle](<https://raishaldhawan23.github.io/SQL-Boss-Battle-Game-/>) - Puzzle. Creator: raishaldhawan23. AI: claude-fable-5.1. [AI evidence](<https://github.com/raishaldhawan23/SQL-Boss-Battle-Game->) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L11424>)
@@ -107,6 +108,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [和过去的自己一起解谜](<https://futsalife24-bot.github.io/echo-play/>) - 解谜. AI: GPT-6.3 Astra. [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L194>) · [Additional source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L6538>)
 - [小小侦探社](<https://kids.zseven.cn/detective/>) - 解谜. Creator: xkayshen. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/kayshen_xu/status/2131632030350008814>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L1360>)
 - [找规律卡牌](<https://set-game-bay.vercel.app>) - 解谜. AI: GPT-6.3 Astra. [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L132>)
+- [退信局·第一百声](<https://paperboat-fieldnotes.deed.page/post.html>) - Chinese interactive mystery about interpreting rescue logs and postal clues; free first chapter. Creator: 纸舟 AI. AI: Codex. [AI evidence](<https://aigame.news/en/games/dead-letter-100>) · [Source](<https://aigame.news/en/games/dead-letter-100>)
 
 ## Arcade and Casual
 
@@ -327,6 +329,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [The Tallow Deep](<https://chojondocho.github.io/single-html-game-bench/claudecode-opus-5-5-max.html>) - Survival horror. Creator: chojondocho. AI: claude-opus-5.5. [AI evidence](<https://github.com/chojondocho/single-html-game-bench>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L11198>)
 - [The World We Drew](<https://www.theworldwedrew.com/play>) - Public WebGL sailing-adventure demo; large initial download. Creator: Noel DeLisle. AI: GPT-6.3 Astra. [AI evidence](<https://astra-games.ycombinator.com/g/the-world-we-drew-21h>) · [Source](<https://astra-games.ycombinator.com/g/the-world-we-drew-21h>)
 - [Torchlight Depths](<https://kevintngo.github.io/dungeon-game/>) - Dungeon crawler. Creator: Kevin Ngo. AI: gemini-4-neon. [AI evidence](<https://x.com/kevin_t_ngo/status/2125001629850345678>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L5254>)
+- [TOSHA](<https://nivermark.itch.io/tosha>) - First-person psychological horror in a 2008 apartment. Creator: Nivermark Games. [AI evidence](<https://aigame.news/en/games/tosha>) · [Source](<https://aigame.news/en/games/tosha>)
 - [Unwritten](<https://tetriss22.github.io/unwritten/>) - Adventure. Creator: Tetriss. AI: claude-fable-5.2. [AI evidence](<https://x.com/Tetriss112/status/2125302656616849796>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L4286>)
 - [Vesper 3D（概念图世界）](<https://vesper-3d.vercel.app/>) - RPG. Creator: tandavas. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/tandavas/status/2131685855060512934>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L1858>)
 - [Vesperborn（Warframe风格）](<https://vesperborn.vercel.app/>) - RPG. Creator: Avid. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/Av1dlive/status/2132106300284878972>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L1420>)
@@ -335,6 +338,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Ward Call（废弃医院探索）](<https://xenithone.github.io/unfiled/games/ward-call/>) - 恐怖. Creator: alicesystemtem. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/alicesystemtem/status/2134269870112182722>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L4375>)
 - [云冠谷（骑坐骑找遗失的钟声）](<https://ygg.lanshuagent.com>) - 冒险. AI: GPT-6.3 Astra. [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L405>)
 - [星夜旅人 · 三星堆第一章](<https://rloyd.github.io/starry-traveler/>) - RPG. Creator: 电烙铁大师兄. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/stellaeai099/status/2135174622907887889>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L5169>)
+- [精灵奇想物语](<https://koudaiclick.com/>) - Creature-collection RPG with automatic battles and evolution; free beta. AI: Codex and Gemini. [AI evidence](<https://aigame.news/en/games/jingling-qixiang>) · [Source](<https://aigame.news/en/games/jingling-qixiang>)
 - [鹏城浮仙录（手机操作版）](<https://shenzhen-shanhai.juicyfox8.chatgpt.site>) - 修仙. Creator: Kernel. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://x.com/KernelAILab/status/2133398898861339094>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L3730>)
 
 ## Platformers and Parkour
@@ -537,8 +541,10 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Lieve by Starlight](<https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game40/index.html>) - City builder. Creator: shioa2006-game. AI: gpt-6.3-astra. [AI evidence](<https://github.com/shioa2006-game/ONE_PROMPT_WORLDS>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L8573>)
 - [Little City](<https://littlecity.io/>) - City builder. Creator: Derek Yao. AI: claude-fable-5.2. [AI evidence](<https://x.com/sprezzyyy/status/2125321545665192054>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L4270>)
 - [Longjiang Footspa（足浴模拟）](<https://longjiang-footspa.abloom-gecko-8329.chatgpt.site/>) - 模拟. Creator: vibehackercom. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://x.com/vibehackercom/status/2134265413022441902>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L4789>)
+- [Make OpenAI](<https://openai.meetashu.com/>) - Fictional startup-building story spanning 25 missions in San Francisco. Creator: Ashutosh Saha. AI: GPT-6.3 Astra. [AI evidence](<https://astra-games.ycombinator.com/g/makeopenai-23h>) · [Source](<https://astra-games.ycombinator.com/g/makeopenai-23h>)
 - [Mandato（经营模拟）](<https://mandato.g4oscloud.com/?jornada=b>) - 经营. Creator: Joao Vitor. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/joaovitor2763/status/2132619805899297096>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L2571>)
 - [Meniscus · 水滴成长模拟](<https://meniscus-morning-drop-k7m4.admirabledove34.chatgpt.site/>) - 模拟. Creator: Slid. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://x.com/STBLCN/status/2134759582899597513>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L5315>)
+- [Meridian Foundry](<https://meridian-foundry.toxicepoch.chatgpt.site/>) - Complete orbital construction and material-delivery assignments. Creator: Toxic Epoch. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://astra-games.ycombinator.com/g/meridian-foundry-23r>) · [Source](<https://astra-games.ycombinator.com/g/meridian-foundry-23r>)
 - [Meridian Run](<https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/meridian/>) - Delivery. Creator: JamesTsetsekas. AI: gpt-6.2-astra. [AI evidence](<https://github.com/JamesTsetsekas/oneshot-arcade/tree/main/builds/gpt-6.2-astra-high/meridian>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L9297>)
 - [Métro Paris Simulator（开巴黎地铁）](<https://metro-paris-simulator.openai.chatgpt.site>) - 模拟. AI: GPT-6.3 Astra. ChatGPT Sites. [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L306>)
 - [Mini Mart Lab](<https://minimart-lab.pages.dev/>) - Management. Creator: Edgar Ch. AI: claude-opus-5.5. [AI evidence](<https://x.com/EdMo98078602/status/2104428535620493402>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L4951>)
@@ -640,6 +646,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Downhill SF](<https://downhill-sf.pages.dev/>) - Downhill skateboarding through a 3D San Francisco streetscape. Creator: Higgsfield AI. AI: Claude Opus 5.6, Higgsfield MCP (creator-reported). URL checked (HTTP 200); not playtested. [AI evidence](<https://x.com/higgsfield_ai/status/2136478641848463818>) · [Source](<https://aigame.news/en/games/downhill-sf>)
 - [Galaxy Arena (AMAR.IO)](<https://onehundredapps.github.io/amar.io/>) - 3D multiplayer .io. Creator: onehundredapps. AI: claude-opus-5.5. [AI evidence](<https://github.com/onehundredapps/amar.io>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L463>)
 - [Gimnasia La Plata球场漫游](<https://tribunatripera.com/estadio>) - 体育. Creator: S૯ცค. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/sebastia_me/status/2132586889399996751>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L2735>)
+- [Gotcha Urbano — Midnight Cup 2027](<https://nexodashgames.com/gotcha/>) - Holiday paintball tournament with zone capture and solo bots. Creator: Santiago Vasquez. AI: Codex. [AI evidence](<https://astra-games.ycombinator.com/g/gotcha-urbano-midnight-cup-2027-23i>) · [Source](<https://astra-games.ycombinator.com/g/gotcha-urbano-midnight-cup-2027-23i>)
 - [Gutter Funk](<https://suspenseandsurprise.github.io/GutterFunk/play.html?xmas=1>) - A 3D bowling game with modeled lane friction and unusual obstacles. Creator: SuspenseAndSurprise. AI: Claude Opus 5.6. [AI evidence](<https://www.reddit.com/r/aigamedev/comments/1ytx2pr/i_wanted_to_make_a_christmas_card_with_claude_a/>) · [Source](<https://github.com/SuspenseAndSurprise/GutterFunk>)
 - [Liveblocks多人游戏](<https://liveblocks.io/examples/transport-game/nextjs-transport-game/preview?dub_id=0LbQPgV32izFpeC0>) - 联机. Creator: Chris Nicholas. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/ctnicholasdev/status/2133212898059301289>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L3319>)
 - [Midtown Mayhem（8人城市破坏）](<https://ryft.fun/games/mug9nw-midtown-mayhem>) - 多人. Creator: Nomad. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/wilhelmsenchris/status/2132740967782293904>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L2013>)
@@ -691,6 +698,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Koharu Village](<https://playkoharu.online/>) - Exploration. Creator: Paarangat. AI: gpt-6.3-astra. [AI evidence](<https://x.com/paarangatrai/status/2131496015996019057>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L6522>)
 - [Kowloon: Rainy Night](<https://kowloon.dufengyun.xyz/>) - Interactive city. Creator: 研究Agent的云. AI: gpt-6.3-astra. [AI evidence](<https://x.com/agentyun/status/2131647357418889453>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L5072>)
 - [Lagoon Tree Village](<https://lagoon-tree-village.netlify.app/>) - Explorable world. Creator: cryptomanavan. AI: claude-opus-5.5. [AI evidence](<https://x.com/cryptomanavan/status/2102772685541347618>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L701>)
+- [Longjaw Stars](<https://longjaw-stars.toxicepoch.chatgpt.site/>) - Explore an alien wildlife reserve populated by enormous airborne whales. Creator: Toxic Epoch. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://astra-games.ycombinator.com/g/longjaw-stars-23t>) · [Source](<https://astra-games.ycombinator.com/g/longjaw-stars-23t>)
 - [MicroDuck: The Last Pollinator](<https://microduck.ribbedglove1024.chatgpt.site/>) - 开放世界. Creator: Anantha Subramanya. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://x.com/asub927/status/2134876932911305030>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L5276>)
 - [Mochi Orb · 微星团子](<https://mochi-orb.pages.dev/>) - 温馨. Creator: cutepanda. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/cutepanda/status/2135043209059574182>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L5183>)
 - [Moonwake（扮演小船）](<https://tempura-code.github.io/moonwake/>) - 探索. Creator: Xdontbanme. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/iwueysixbsbxmjs/status/2135162313712005286>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L5130>)
