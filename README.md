@@ -2,7 +2,7 @@
 
 A public, human-readable collection of existing AI-assisted browser games, maintained by [Pewnio](https://pewnio.com).
 
-**924 game links** · **192 ChatGPT Sites links** · Updated 2026-12-29
+**927 game links** · **192 ChatGPT Sites links** · Updated 2026-12-29
 
 [Play on Pewnio](https://pewnio.com) · [Contribute a game](CONTRIBUTING.md) · [Suggest an addition](https://github.com/Haizhilingyu/awesome-ai-games/issues/new)
 
@@ -13,9 +13,9 @@ A public, human-readable collection of existing AI-assisted browser games, maint
 - [Action and Combat (126)](#action-and-combat)
 - [Adventure and RPG (86)](#adventure-and-rpg)
 - [Platformers and Parkour (28)](#platformers-and-parkour)
-- [Racing and Driving (119)](#racing-and-driving)
+- [Racing and Driving (121)](#racing-and-driving)
 - [Flight and Space (58)](#flight-and-space)
-- [Simulation and Management (99)](#simulation-and-management)
+- [Simulation and Management (100)](#simulation-and-management)
 - [Strategy and Defense (55)](#strategy-and-defense)
 - [Sports and Multiplayer (41)](#sports-and-multiplayer)
 - [Exploration and Sandbox (94)](#exploration-and-sandbox)
@@ -479,6 +479,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Desert Rave](<https://evloong-desert-rave.crdc95k4nj.chatgpt.site/?track=canyon&lang=en&sky=canyon-sun>) - Desert car racing with daytime and nighttime events. Creator: li zhen. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://astra-games.ycombinator.com/g/desert-rave-258>) · [Source](<https://astra-games.ycombinator.com/g/desert-rave-258>)
 - [Dimension Racer · Valdora](<https://dimension-racer.leaflessmacaw256.chatgpt.site/>) - 3D racing prototype built with Blender and Three.js. Creator: Pabak Prasanna Pany. AI: GPT-6.3 Astra. ChatGPT Sites. URL checked (HTTP 200); not playtested. [AI evidence](<https://x.com/PabakPany/status/2137130185619386879>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml>)
 - [Dubai Open World Racing（迪拜赛车）](<https://racemycity.com/>) - 竞速. Creator: Anurag Bhagsain. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/abhagsain/status/2131659049246581024>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L1643>)
+- [Dune Marble](<https://arch-crisp-mist-heart.grok.me/>) - Desert marble racing with selectable racers and turbo boosts. Creator: @foxmr507. AI: Grok. [AI evidence](<https://x.com/foxmr507/status/2137535765814890871>) · [Source](<https://www.promptshipped.com/app/dune-marble-marble-racing-game-built-with-grok>)
 - [Fall Line](<https://nipale-ai.github.io/opus-5-5-overnight-builds/fall-line/>) - Freeride snowboarding. Creator: Nipale-ai. AI: claude-opus-5.5. [AI evidence](<https://github.com/Nipale-ai/opus-5-5-overnight-builds>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L354>)
 - [Farestorm](<https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/farestorm/>) - Driving. Creator: JamesTsetsekas. AI: gpt-6.2-astra. [AI evidence](<https://github.com/JamesTsetsekas/oneshot-arcade/tree/main/builds/gpt-6.2-astra-high/farestorm>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L9284>)
 - [Fastlane Open World Racing](<https://tesana.com/game/fastlane-open-world-racing/play>) - 竞速. Creator: S. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/Rubzem/status/2131878649125343465>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L1336>)
@@ -566,6 +567,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Turbo Stack](<https://turbo-stack-nine.vercel.app/>) - Racing. Creator: bluedev. AI: claude-fable-5.2. [AI evidence](<https://x.com/blueemi99/status/2124207899501101247>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L6434>)
 - [Vértice Racing](<https://vertice-racing-breno.eagerowlet24.chatgpt.site/>) - 竞速. Creator: Breno. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://x.com/brenocooler98/status/2135145754343711134>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L5197>)
 - [Vice ’86](<https://heat.pplx.app/>) - Driving. Creator: Aravind Srinivas. AI: claude-fable-5.2. [AI evidence](<https://x.com/AravSrinivas/status/2122338465648103676>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L4181>)
+- [Wakecrusher: Boat Duel](<https://wakecrusher.sloptotop.com/>) - Arcade powerboat racing through harbor courses. Creator: Ilya. AI: GPT-6.3 Astra. [AI evidence](<https://astra-games.ycombinator.com/g/wakecrusher-boat-duel-2b1>) · [Source](<https://astra-games.ycombinator.com/g/wakecrusher-boat-duel-2b1>)
 - [Wild Pursuit](<https://wild-pursuit.kuan050812.chatgpt.site/>) - Off-road wildlife pursuit game with challenges and a vehicle collection. Creator: HengZheng Lian. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://astra-games.ycombinator.com/g/wild-pursuit-26h>) · [Source](<https://astra-games.ycombinator.com/g/wild-pursuit-26h>)
 - [Windup Bay（赛车角色养成）](<https://windupbay.vercel.app/>) - 竞速. Creator: Derya Unutmaz, MD. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/DeryaTR_/status/2131878174145528269>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L862>)
 - [Wobble Rush](<https://stekhub.github.io/webrtc-games/wobble-rush/index-fable-5.2.html>) - Obstacle race. Creator: stekhub. AI: claude-fable-5.2. [AI evidence](<https://github.com/stekhub/webrtc-games>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L11003>)
@@ -714,6 +716,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Signal Dilemma](<https://tanuu5.github.io/signal-dilemma/>) - Traffic management. Creator: tanuu5. AI: claude-opus-5.5. [AI evidence](<https://github.com/tanuu5/signal-dilemma>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L9527>)
 - [Skyhold](<https://skyhold.lol/>) - Building. Creator: bobaaa. AI: claude-opus-5.5. [AI evidence](<https://x.com/bobaaa_ai/status/2108495368585371666>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L4777>)
 - [Stillwater Aquarium（养一缸鱼）](<https://stillwater-aquarium.vercel.app>) - 模拟. AI: GPT-6.3 Astra. [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L393>)
+- [SUMBI — The Breath of Jeju](<https://lsszz2100.github.io/sumbi-haenyeo-jeju/>) - Freediving game about collecting abalone and managing breath underwater. Creator: Sangseon Lee. AI: GPT-6.3 Astra (review/refactor). [AI evidence](<https://astra-games.ycombinator.com/g/sumbi-the-breath-of-jeju-2bg>) · [Source](<https://astra-games.ycombinator.com/g/sumbi-the-breath-of-jeju-2bg>)
 - [Summit Valley](<https://www.playsummitvalley.com/>) - Management. Creator: Nat Eliason. AI: gpt-6.3-astra. [AI evidence](<https://x.com/nateliason/status/2131740942574973122>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L4379>)
 - [Sundrift](<https://wesche.com/lab/astra/boat-explorer/>) - Sailing exploration. Creator: Wësche. AI: gpt-6-astra. [AI evidence](<https://x.com/WescheNex1q/status/2100043868565561533>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L1814>)
 - [SUP Taxi Limassol](<https://suptaxi.summonsense.com/>) - Paddleboard passenger-taxi adventure along Limassol's waterfront. Creator: Mikhail Smirnov. AI: ChatGPT and Codex. [AI evidence](<https://astra-games.ycombinator.com/g/sup-taxi-limassol-28r>) · [Source](<https://astra-games.ycombinator.com/g/sup-taxi-limassol-28r>)
