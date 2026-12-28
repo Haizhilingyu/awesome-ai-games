@@ -2,7 +2,7 @@
 
 A public, human-readable collection of existing AI-assisted browser games, maintained by [Pewnio](https://pewnio.com).
 
-**819 game links** · **168 ChatGPT Sites links** · Updated 2026-12-28
+**828 game links** · **169 ChatGPT Sites links** · Updated 2026-12-28
 
 [Play on Pewnio](https://pewnio.com) · [Contribute a game](CONTRIBUTING.md) · [Suggest an addition](https://github.com/Haizhilingyu/awesome-ai-games/issues/new)
 
@@ -10,14 +10,14 @@ A public, human-readable collection of existing AI-assisted browser games, maint
 
 - [Puzzle and Board Games (81)](#puzzle-and-board-games)
 - [Arcade and Casual (70)](#arcade-and-casual)
-- [Action and Combat (113)](#action-and-combat)
+- [Action and Combat (114)](#action-and-combat)
 - [Adventure and RPG (70)](#adventure-and-rpg)
 - [Platformers and Parkour (24)](#platformers-and-parkour)
-- [Racing and Driving (110)](#racing-and-driving)
-- [Flight and Space (48)](#flight-and-space)
-- [Simulation and Management (89)](#simulation-and-management)
+- [Racing and Driving (112)](#racing-and-driving)
+- [Flight and Space (51)](#flight-and-space)
+- [Simulation and Management (91)](#simulation-and-management)
 - [Strategy and Defense (47)](#strategy-and-defense)
-- [Sports and Multiplayer (32)](#sports-and-multiplayer)
+- [Sports and Multiplayer (33)](#sports-and-multiplayer)
 - [Exploration and Sandbox (85)](#exploration-and-sandbox)
 - [Other Games (50)](#other-games)
 - [Sources and attribution](#sources-and-attribution)
@@ -237,6 +237,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Gate of Mists (雾隐山门)](<https://wuyin-shanmen.op7418.chatgpt.site/>) - Explore mountain paths and choose rooms in a martial-arts roguelike. Creator: Guizang (@op7418). AI: GPT-6.3 Astra. ChatGPT Sites. URL checked (HTTP 200); not playtested. [AI evidence](<https://x.com/op7418/status/2134840940666003521>) · [Source](<https://amusehall.com/games/gate-of-mists/>) · [Additional source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L5382>)
 - [GEMs Cave Shooter（洞穴射击）](<https://gems-cave-shooter.flourishingseal128.chatgpt.site/>) - 射击. Creator: Don. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://x.com/DonPudgy/status/2132360189563027528>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L1396>)
 - [Giantess Arena（巨人破坏多人游戏）](<https://arena.gtsfun.com/>) - 射击. Creator: GiantessPlayground. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/gtsplayground/status/2131813319468302489>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L1570>)
+- [Glow Rush](<https://anzatok.com/glow/glowrush>) - Online fighting game for friends. Creator: defido. [AI evidence](<https://x.com/defido/status/2137253420742611266>) · [Source](<https://www.promptshipped.com/app/glow-rush-browser-fighting-game-vibe-coded>)
 - [Gogh Strike](<https://gogh-strike.surge.sh/>) - 5v5 fps. Creator: Peter Gostev. AI: gpt-6-astra. [AI evidence](<https://x.com/petergostev/status/2096013280519016608>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L1263>)
 - [Hitofude](<https://shubhu121.github.io/hitdude/play/>) - Action. Creator: Shubhu. AI: claude-fable-5.2. [AI evidence](<https://x.com/positronx_/status/2120374208043876422>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L4034>)
 - [Infinite Blade Realm（无限剑域）](<https://infinite-blade-realm.artistichutch8.chatgpt.site/>) - 动作. Creator: 株式会社Emu-One｜Fire Beast｜. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://x.com/EmuOne1/status/2133235123357368693>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L3935>)
@@ -404,8 +405,10 @@ This is a discovery collection, not a verified publishing queue. Most links have
 
 ## Racing and Driving
 
+- [After Rain — Meridian Run](<https://after-rain-astra.taahirbhamjee.workers.dev/>) - Circuit racing with rewindable replays. Creator: Taahir Bhamjee. AI: GPT-6.3 Astra. [AI evidence](<https://astra-games.ycombinator.com/g/after-rain-meridian-run-26s>) · [Source](<https://astra-games.ycombinator.com/g/after-rain-meridian-run-26s>)
 - [Afterburn: Rocket Racing](<https://afterburn-racing.vercel.app/>) - Racing. Creator: Aksh. AI: gpt-6.3-astra. [AI evidence](<https://x.com/akshdeeps_001/status/2131787642203451597>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L12886>)
 - [AFTERBURN（垂直驾驶与推进器）](<https://afterburn-gold.vercel.app/>) - 驾驶. Creator: Fame. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/thatsavant/status/2133413497325142429>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L3804>)
+- [Afterglow Drift](<https://lkuczborski.github.io/Afterglow/>) - Browser drifting game. Creator: lkuczborski. AI: Claude. [AI evidence](<https://x.com/lkuczborski/status/2137273217069027665>) · [Source](<https://www.promptshipped.com/app/afterglow-drift-browser-drifting-game-built-with-claude>)
 - [Afterglow Mumbai（孟买驾驶）](<https://yashasvi0427.github.io/afterglow-mumbai/>) - 驾驶. Creator: Yashasvi Singh. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/yaashasviii/status/2132765665249603808>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L3073>)
 - [APEX · San Francisco 2086](<https://sf-f1.vercel.app/>) - 竞速. Creator: Aljosa. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/innovv/status/2132523747529879975>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L2371>)
 - [APEX CLUB — Bay Kart Grand Prix](<https://apex-club-racing.vercel.app>) - Kart racing. Creator: Ryan. AI: gpt-6-astra. [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L1864>)
@@ -530,6 +533,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Echo Wing · 昨日僚机](<https://echo-wing-last-train.nimblehoneydew512.chatgpt.site/>) - 飞行. Creator: buffet63987417. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://x.com/buffet63987417/status/2134398001368223967>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L4859>)
 - [Final Arc](<https://kingravi17.github.io/final-arc-flight/>) - Aircraft takeoff, navigation and landing missions with free flight. Creator: Ravi Kumar. AI: GPT-6.3 Astra. [AI evidence / Source](<https://astra-games.ycombinator.com/g/final-arc-244>)
 - [First Flight: 8-Bit](<https://firstcoingames.itch.io/first-flight-8-bit>) - Retro airplane arcade game with aircraft upgrades and an endless mode. Creator: firstcoingames. AI: Claude. [AI evidence](<https://www.reddit.com/r/ClaudeAI/comments/1yt5ihg/what_did_you_do_with_your_extra_christmas_usage/>) · [Source](<https://www.reddit.com/r/ClaudeAI/comments/1yt5ihg/what_did_you_do_with_your_extra_christmas_usage/>)
+- [Fly.com 2.0](<https://fly.pieter.com>) - Browser flight game. Creator: levelsio. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/levelsio/status/2136749025026326593>) · [Source](<https://gameslop.live/games/fly-com-2-0/>)
 - [Flyby（飞行游戏）](<https://flyby.rafalofficialyt.chatgpt.site/>) - 飞行. Creator: Rafa. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://x.com/RafaCrackYT/status/2133747003519652063>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L4054>)
 - [Fortress](<https://b17fortress.com/>) - Historical wartime aviation game. Creator: Pete North. AI: Claude Opus 5.6; Grok. [AI evidence](<https://browsergaming.com/games/fortress/>) · [Source](<https://browsergaming.com/games/fortress/>)
 - [Galaxy Dive](<https://galaxy-dive.vercel.app/>) - Space. Creator: Marko Vineli. AI: claude-fable-5.2. [AI evidence](<https://x.com/handsher_NGU/status/2119910478025789655>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L9684>)
@@ -540,6 +544,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Land, If You Can](<https://landifyoucan.naylalabs.xyz/>) - Flight sim. Creator: Taniai\_. AI: gpt-6-astra. [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L1761>)
 - [Midnight Sleigh（圣诞雪橇）](<https://midnight-sleigh-sk25.glitteringrobin16.chatgpt.site/>) - 飞行. Creator: skjtwts. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://x.com/skjtwts/status/2134354946552471827>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L4873>)
 - [Monsoon Rescue](<https://monsoon-rescue-two-skips.amityonline-9548.chatgpt.site/>) - Fly a rescue helicopter on Himalayan mountain missions. Creator: Mohammad Arafanh Amity. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence / Source](<https://astra-games.ycombinator.com/g/monsoon-rescue-24j>)
+- [Moon Rover](<https://www.hovrpad.com/game/moon_rover_sim/moon-rover.html>) - Lunar rover driving simulator. Creator: HovrPadPro. AI: Claude. [AI evidence](<https://x.com/HovrPadPro/status/2137260050104365130>) · [Source](<https://www.promptshipped.com/app/moon-rover-lunar-rover-simulator-built-with-claude>)
 - [Moongoons](<https://moongoons.app>) - Multiplayer space flight combat game. Creator: RayFernando1337. AI: GPT-6.3 Astra. [AI evidence](<https://gameslop.live/games/moongoons/>) · [Source](<https://gameslop.live/games/moongoons/>)
 - [NO AIR — Hadley Rille](<https://max7.dev/no-air/>) - Lunar exploration and flight simulation around the Apollo 15 site. Creator: Atakan Karsli. AI: GPT-6.3 Astra. [AI evidence](<https://astra-games.ycombinator.com/g/no-air-hadley-rille-25r>) · [Source](<https://astra-games.ycombinator.com/g/no-air-hadley-rille-25r>)
 - [No Fly Zone](<https://noflyzonegame.com/>) - FPV drone racing game with timed courses and freestyle flight. Creator: Javi. AI: GPT-6.3 Astra, OpenAI Codex, Claude Opus 5.6 and Grok. [AI evidence](<https://browsergaming.com/games/no-fly-zone/>) · [Source](<https://browsergaming.com/games/no-fly-zone/>)
@@ -557,6 +562,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [SkyGlide](<https://joji228.github.io/SkyGlide/>) - Flight. Creator: Joji228. AI: gpt-6.3-astra. [AI evidence](<https://github.com/Joji228/SkyGlide>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L10925>)
 - [Space Xplorer](<https://www.spacexplorer.app/>) - Interactive space missions, docking and planetary exploration. Creator: Janak. [AI evidence](<https://browsergaming.com/games/space-xplorer/>) · [Source](<https://browsergaming.com/games/space-xplorer/>)
 - [The Crack](<https://wingsuit.thrivedigital.studio/>) - Wingsuit flying game over Swiss mountain scenery. Creator: thriveweb. AI: Claude Opus 5.6. [AI evidence](<https://www.promptshipped.com/app/the-crack-wingsuit-game-built-with-claude>) · [Source](<https://www.promptshipped.com/app/the-crack-wingsuit-game-built-with-claude>)
+- [The Lights of Ventosa](<https://flight-simulator-game.antonmos25.workers.dev/>) - Airliner flight simulator with cockpit controls. Creator: Mark Vasilyev. AI: Claude Opus 5.6. [AI evidence](<https://x.com/themarkvasilyev/status/2137245136199299261>) · [Source](<https://aigame.news/en/games/lights-of-ventosa>)
 - [Thermal](<https://loktar00.github.io/llm-test-pages/fable52-hang-glider/>) - Gliding. Creator: Loktar. AI: claude-fable-5.2. [AI evidence](<https://x.com/loktar00/status/2121005021131083851>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L4065>)
 - [Through the Old Station](<https://spring-flight.magnificentepoch810980.chatgpt.site/>) - Flying. Creator: 玄白. AI: gpt-6.3-astra. ChatGPT Sites. [AI evidence](<https://x.com/Hugh96Mh/status/2131730567721107938>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L11831>)
 - [Tidewing · Riviera（飞行竞速）](<https://tidewing-riviera.fullchub28.chatgpt.site/>) - 飞行. Creator: fullchub\_. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://x.com/fullchub_/status/2134150734518378880>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L4732>)
@@ -597,6 +603,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Hakobi Algorithm](<https://tanuu5.github.io/hakobi-algorithm/>) - Logistics. Creator: tanuu5. AI: claude-opus-5.5. [AI evidence](<https://github.com/tanuu5/hakobi-algorithm>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L9430>)
 - [Hamster Colony](<https://kostikoneuro.github.io/astra-6-2-solo/5-hamsters/game/>) - Simulation. Creator: KostiKoNeuro. AI: gpt-6.2-astra. [AI evidence](<https://github.com/KostiKoNeuro/astra-6-2-solo>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L9088>)
 - [Helike](<https://helike.io/>) - Guide an evolving species from a single cell to a spacefaring civilization. Creator: Ok_Insurance_919. AI: Claude Code. [AI evidence](<https://www.reddit.com/r/ClaudeCode/comments/1ytysqy/played_spore_in_2008_and_got_tired_of_waiting_for/>) · [Source](<https://www.reddit.com/r/ClaudeCode/comments/1ytysqy/played_spore_in_2008_and_got_tired_of_waiting_for/>)
+- [Highacre](<https://highacre.itzejemplo.chatgpt.site/>) - 3D farm simulation with tractors, crops and co-op harvesting. Creator: Jairo Alexander Mota Silva. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://astra-games.ycombinator.com/g/highacre-26r>) · [Source](<https://astra-games.ycombinator.com/g/highacre-26r>)
 - [Hydro（水模拟）](<https://patch.gg/blendi/hydro>) - 模拟. Creator: Blendi. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/BlendiByl/status/2131872051397062794>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L1845>)
 - [Joyce Pocket Cat（模拟刷推）](<https://joyce-pocket-cat.metricflare.chatgpt.site/>) - 模拟. Creator: Joyce\_💖. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://x.com/joyce24beats/status/2132019358495076491>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L1618>)
 - [Kitchen Rush](<https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/kitchen-rush.svg>) - Co-op cooking. Creator: OpenVGLab. AI: claude-opus-5.5. [AI evidence](<https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L592>)
@@ -650,6 +657,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Theme Park Empire（乐园经营）](<https://theme-park-empire.foamyhull8.chatgpt.site/>) - 经营. Creator: RoughRyderStage. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://x.com/RoughRyderStage/status/2134445870330626096>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L4831>)
 - [Tidewater](<https://dgreenheck.github.io/tidewater/>) - Island fishing. Creator: dgreenheck. AI: claude-opus-5.5. [AI evidence](<https://x.com/dangreenheck/status/2103004432786993341>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L304>)
 - [Torre di Gelato](<https://miaai-lab.github.io/Claude-Fable-5.2-HTML-Files/068-gelato-tower.html>) - Physics. Creator: MiaAI-Lab. AI: claude-fable-5.2. [AI evidence](<https://github.com/MiaAI-Lab/Claude-Fable-5.2-HTML-Files>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L11554>)
+- [Ustad Motors](<https://ustad-motors.fuzzypan.workers.dev/>) - Garage and vehicle test-drive simulator. Creator: fuzzzypan. AI: Claude. [AI evidence](<https://x.com/fuzzzypan/status/2137264665675825302>) · [Source](<https://www.promptshipped.com/app/ustad-motors-garage-simulator-game-built-with-claude>)
 - [Vector Crash Lab](<https://cryptopiy.github.io/Claude-Fable-5.1-AI-Games/games/02-car-crash-lab/dist/>) - Physics. Creator: Cryptopiy. AI: claude-fable-5.1. [AI evidence](<https://github.com/Cryptopiy/Claude-Fable-5.1-AI-Games>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L11756>)
 - [Whisker Bay（当一只橘猫）](<https://play.blcnyy.dev/whisker-bay>) - 模拟. Creator: Ömer Balkan (BLCNYY). AI: GPT-6.3 Astra. [AI evidence](<https://x.com/BLCNYY/status/2131511491702518091>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L105>) · [Additional source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L4615>)
 - [会自己演化的小镇](<https://admirable-profiterole-8df2f4.netlify.app>) - 模拟. AI: GPT-6.3 Astra. [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L466>)
@@ -738,6 +746,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Snow Day](<https://jessecorrington.com/games/snow-day/>) - Winter multiplayer games including snowball battles, sled races, and snowball rolling. Creator: Jesse Corrington. AI: Claude Opus 5.6. [AI evidence](<https://www.reddit.com/r/vibecoding/comments/1ytr2cc/i_made_a_3v3_tactical_snowball_shooter_for/>) · [Source](<https://www.reddit.com/r/vibecoding/comments/1ytr2cc/i_made_a_3v3_tactical_snowball_shooter_for/>)
 - [Spillway Run](<https://kostikoneuro.github.io/astra-6-2-solo/4-minigolf/game/>) - Mini golf. Creator: KostiKoNeuro. AI: gpt-6.2-astra. [AI evidence](<https://github.com/KostiKoNeuro/astra-6-2-solo>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L11315>)
 - [Stadium Elite — El Clásico](<https://stadium-elite.mindblown.ai/>) - 3d football/soccer. Creator: Mindblown. AI: gpt-6-astra. [AI evidence](<https://x.com/mindblown_ai/status/2097777996480577803>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L1700>)
+- [STILLBREAK](<https://jasonmichalas.github.io/stillbreak/>) - BMX trick riding through a frozen city and breaking wave. Creator: JasonMich. AI: GPT-6.3 Astra. [AI evidence](<https://browsergaming.com/games/stillbreak/>) · [Source](<https://browsergaming.com/games/stillbreak/>)
 - [Sunbreak Skate Bay（3D 滑板）](<https://sunbreak-skate-bay.toastydish.chatgpt.site>) - 体育. Creator: toastydish. AI: GPT-6.3 Astra. ChatGPT Sites. [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L581>)
 - [The Toy Court（双人同键盘）](<https://the-toy-court.pageofzk.chatgpt.site/>) - 双人. Creator: KevinZeka. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://x.com/zekagaga/status/2132741587918864770>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L1968>)
 - [Tie-Break](<https://pixelplays.games/tie-break/>) - Tennis. Creator: Amir Mushich. AI: claude-opus-5.5. [AI evidence](<https://x.com/AmirMushich/status/2116509069477621819>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L11383>)
