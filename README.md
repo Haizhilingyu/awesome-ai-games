@@ -2,23 +2,23 @@
 
 A public, human-readable collection of existing AI-assisted browser games, maintained by [Pewnio](https://pewnio.com).
 
-**897 game links** · **185 ChatGPT Sites links** · Updated 2026-12-28
+**903 game links** · **189 ChatGPT Sites links** · Updated 2026-12-28
 
 [Play on Pewnio](https://pewnio.com) · [Contribute a game](CONTRIBUTING.md) · [Suggest an addition](https://github.com/Haizhilingyu/awesome-ai-games/issues/new)
 
 ## Contents
 
-- [Puzzle and Board Games (86)](#puzzle-and-board-games)
-- [Arcade and Casual (75)](#arcade-and-casual)
+- [Puzzle and Board Games (87)](#puzzle-and-board-games)
+- [Arcade and Casual (76)](#arcade-and-casual)
 - [Action and Combat (121)](#action-and-combat)
-- [Adventure and RPG (80)](#adventure-and-rpg)
+- [Adventure and RPG (82)](#adventure-and-rpg)
 - [Platformers and Parkour (28)](#platformers-and-parkour)
-- [Racing and Driving (118)](#racing-and-driving)
+- [Racing and Driving (119)](#racing-and-driving)
 - [Flight and Space (58)](#flight-and-space)
 - [Simulation and Management (97)](#simulation-and-management)
 - [Strategy and Defense (51)](#strategy-and-defense)
 - [Sports and Multiplayer (41)](#sports-and-multiplayer)
-- [Exploration and Sandbox (92)](#exploration-and-sandbox)
+- [Exploration and Sandbox (93)](#exploration-and-sandbox)
 - [Other Games (50)](#other-games)
 - [Sources and attribution](#sources-and-attribution)
 - [Contributing](#contributing)
@@ -50,6 +50,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Echo Atlas: Paradox](<https://echo-atlas-3d.maksutovdesign-ru.chatgpt.site/?lang=en>) - Linked-orb puzzles with board rotation and time rewind. Creator: Евгений Максутов. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://astra-games.ycombinator.com/g/echo-atlas-paradox-236>) · [Source](<https://astra-games.ycombinator.com/g/echo-atlas-paradox-236>)
 - [Echoes of Bronze · 一鸣千年](<https://shawnsiao.github.io/yiming-echoes/>) - Musical memory challenges with an interactive bronze bell instrument. Creator: siao siao. AI: GPT-6.3 Astra. [AI evidence](<https://astra-games.ycombinator.com/g/echoes-of-bronze-25x>) · [Source](<https://astra-games.ycombinator.com/g/echoes-of-bronze-25x>)
 - [Escape the Fable](<https://ai-gamez-r-funz.github.io/escape-the-fable/>) - Puzzle. Creator: ai-gamez-r-funz. AI: claude-fable-5.2. [AI evidence](<https://github.com/ai-gamez-r-funz/escape-the-fable>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L9035>)
+- [Falkenruh: The Winter Signal](<https://falkenruh-winter-signal.violetknot128.chatgpt.site/>) - Atmospheric 3D scene with a three-lantern lighting objective. Creator: Oleksandr Halytskyi. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://astra-games.ycombinator.com/g/falkenruh-the-winter-signal-28d>) · [Source](<https://astra-games.ycombinator.com/g/falkenruh-the-winter-signal-28d>)
 - [Fangcun Realms](<https://jerryliu369.github.io/43gg/?app=fangcun-realms>) - Board game. Creator: JerryLiu369. AI: claude-opus-5.5. [AI evidence](<https://github.com/JerryLiu369/43gg>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L11055>)
 - [Founder Killer](<https://madanchaollapark.github.io/proxy-fight-w27/>) - Hidden-role tabletop game about a corporate boardroom vote. Creator: Madan Chaolla Park. AI: GPT-6.3 Astra. [AI evidence](<https://astra-games.ycombinator.com/g/founder-killer-25n>) · [Source](<https://astra-games.ycombinator.com/g/founder-killer-25n>)
 - [Ge mig sill!](<https://gkapusta.github.io/advent-of-slop-08-learning-languages/>) - Language game. Creator: gkapusta. AI: claude-fable-5.2. [AI evidence](<https://github.com/gkapusta/advent-of-slop-08-learning-languages>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L9062>)
@@ -180,6 +181,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Railfang](<https://www.aigameshare.com/games/railfang>) - Draw tracks for a growing train and evade hazards. Creator: Starwhisk Post. AI: Codex. [AI evidence](<https://aigame.news/en/games/railfang>) · [Source](<https://aigame.news/en/games/railfang>)
 - [Retro War](<https://arcade.ronkiehn.dev/retro-war>) - 街机. Creator: rawn. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/reallyrawn/status/2133385782601937381>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L3848>)
 - [Riff Riot（3D节奏游戏）](<https://riff-riot-iota.vercel.app/>) - 音乐. Creator: Donsie. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/The_Donsie/status/2132741053513908643>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L1953>)
+- [Rock Rock Rock](<https://rockrockrock.virtuoz-solutions.com/>) - 3D rock-breaking game with solo and multiplayer modes. Creator: Enzo Chevallier. AI: GPT-6.3 Astra. [AI evidence](<https://astra-games.ycombinator.com/g/rock-rock-rock-28b>) · [Source](<https://astra-games.ycombinator.com/g/rock-rock-rock-28b>)
 - [Rooftop Laundry](<https://pixelplays.games/laundry/>) - Arcade. Creator: Amir Mushich. AI: claude-opus-5.5. [AI evidence](<https://x.com/AmirMushich/status/2116509069477621819>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L11369>)
 - [Ropebound](<https://jerryliu369.github.io/43gg/?app=ropebound>) - Arcade. Creator: JerryLiu369. AI: gpt-6.3-astra. [AI evidence](<https://github.com/JerryLiu369/43gg>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L11107>)
 - [Sky Dunk](<https://zappigames.com/sky-dunk>) - 休闲. Creator: Mm. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/bigdickjujack/status/2133855612798673165>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L4304>)
@@ -324,6 +326,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 
 - [A Dragon Under the Sky](<https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game36/index.html>) - Adventure. Creator: shioa2006-game. AI: gpt-6.3-astra. [AI evidence](<https://github.com/shioa2006-game/ONE_PROMPT_WORLDS>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L8517>)
 - [Again: The Pelican Test](<https://again-the-pelican-test.vercel.app/>) - Horror. Creator: Piko. AI: gpt-6.3-astra. [AI evidence](<https://x.com/PikoCosmicPanda/status/2131619270828454092>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L5042>)
+- [Alice's Adventures in Wonderland](<https://alice-wonderland-toxic-epoch.toxicepoch.chatgpt.site/>) - Chapter-based 3D adventure through Wonderland. Creator: Toxic Epoch. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://astra-games.ycombinator.com/g/alice-s-adventures-in-wonderland-28k>) · [Source](<https://astra-games.ycombinator.com/g/alice-s-adventures-in-wonderland-28k>)
 - [Ashen Bell III（骑龙中世纪RPG）](<https://ashen-bell-iii.tokengremlin.chatgpt.site/>) - RPG. Creator: Token Gremlin. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://x.com/TokenGremlin/status/2133285790893633568>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L3612>)
 - [Ashen Pass（类只狼）](<https://ashenpass.com/>) - RPG. Creator: Daniel Nguyen. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/daniel_nguyenx/status/2132135005736579397>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L1669>)
 - [Astral Wake](<https://astral-wake.vercel.app/>) - Explore a rain-soaked city and board a mysterious missing train. Creator: @rafaelrabl. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/rafaelrabl/status/2132416654755983829>) · [Source](<https://browsergaming.com/games/astral-wake>)
@@ -384,6 +387,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [The Legend of YC](<https://madanchaollapark.github.io/legend-of-yc/>) - Guide a clockwork knight across a small 3D island. Creator: Madan Chaolla Park. AI: GPT-6.3 Astra. [AI evidence / Source](<https://astra-games.ycombinator.com/g/the-legend-of-yc-24t>)
 - [The Show](<https://the-show-jaipur.vercel.app/>) - Palace adventure chasing a puppet show through Jaipur. AI: Claude. [AI evidence](<https://www.promptshipped.com/app/the-show-puppet-show-game-built-with-claude>) · [Source](<https://www.promptshipped.com/app/the-show-puppet-show-game-built-with-claude>)
 - [The Tallow Deep](<https://chojondocho.github.io/single-html-game-bench/claudecode-opus-5-5-max.html>) - Survival horror. Creator: chojondocho. AI: claude-opus-5.5. [AI evidence](<https://github.com/chojondocho/single-html-game-bench>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L11198>)
+- [The Time Machine](<https://the-time-machine.toxicepoch.chatgpt.site/>) - First-person Victorian time-travel adventure inspired by H. G. Wells. Creator: Toxic Epoch. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://astra-games.ycombinator.com/g/the-time-machine-28f>) · [Source](<https://astra-games.ycombinator.com/g/the-time-machine-28f>)
 - [The World We Drew](<https://www.theworldwedrew.com/play>) - Public WebGL sailing-adventure demo; large initial download. Creator: Noel DeLisle. AI: GPT-6.3 Astra. [AI evidence](<https://astra-games.ycombinator.com/g/the-world-we-drew-21h>) · [Source](<https://astra-games.ycombinator.com/g/the-world-we-drew-21h>)
 - [Thin Ice](<https://opengame.io/g/jbgzy3czpf>) - Survival horror game with alternating survivor and wolf roles. Creator: Neekhil Vatsa. [AI evidence](<https://browsergaming.com/games/thin-ice-neekhil-vatsa/>) · [Source](<https://browsergaming.com/games/thin-ice-neekhil-vatsa/>)
 - [Torchlight Depths](<https://kevintngo.github.io/dungeon-game/>) - Dungeon crawler. Creator: Kevin Ngo. AI: gemini-4-neon. [AI evidence](<https://x.com/kevin_t_ngo/status/2125001629850345678>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L5254>)
@@ -509,6 +513,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Rain Stage VIII · Apex Trails](<https://rain.dhruvsaroha.space/>) - Motorcycle rally with practice, computer riders and private races. Creator: DhruvvSaroha. AI: Claude Opus 5.6; GPT-6.3 Astra. [AI evidence](<https://www.promptshipped.com/app/rain-stage-viii-motorcycle-rally-game-vibe-coded>) · [Source](<https://www.promptshipped.com/app/rain-stage-viii-motorcycle-rally-game-vibe-coded>)
 - [Rascal Rush](<https://rascal-rush.hestrny.chatgpt.site/>) - 竞速. Creator: Henry Tuwhangai. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://x.com/Hestrny/status/2134961346475413546>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L4987>)
 - [Rift: The Veyra Run](<https://arnz.dev/world/rift>) - Race hovercraft through a jungle moon circuit. Creator: Arnav Salkade. AI: GPT-6.3 Astra. [AI evidence / Source](<https://astra-games.ycombinator.com/g/rift-the-veyra-run-24p>)
+- [Russian Rush](<https://my-driver-arena.slimdotterel256.chatgpt.site/>) - Arcade car arena with combat and pursuit modes. Creator: aero transfer. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://astra-games.ycombinator.com/g/russian-rush-28c>) · [Source](<https://astra-games.ycombinator.com/g/russian-rush-28c>)
 - [Sayan Pass（计时赛）](<https://sayan-pass.beadedounce7.chatgpt.site/>) - 竞速. Creator: EgorBo. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://x.com/EgorBo/status/2134995686857023664>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L5156>)
 - [School Run（晨间接送）](<https://playschoolrun.com/>) - 驾驶. Creator: Anthony Wymond. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/anthonywymond/status/2133363783485771855>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L3876>)
 - [Shibuya Afterglow（涩谷雨夜驾驶）](<https://sites.uravation.com/shibuya-afterglow>) - 竞速. Creator: すぐる | ChatGPTガチ勢 𝕏. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/SuguruKun_ai/status/2131953259095204072>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L874>)
@@ -883,6 +888,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Solarpunk 2047 · Garden City](<https://70ki8suda.com/garden-city/>) - Explore a near-future garden city and its small interactive scenes. Creator: 70ki8suda. AI: GPT-6.3 Astra. URL checked (HTTP 200); not playtested. [AI evidence](<https://x.com/70ki8suda/status/2136048639458074858>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml>)
 - [Solstice Lantern Drift（灯笼漂流）](<https://solstice-lantern-drift.multiballer.chatgpt.site/>) - 独立游戏. Creator: Alex Gopoian. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://x.com/HumblyAlex/status/2132134906192863515>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L1756>)
 - [Starcream（暗能量与中子星探索）](<https://starcream.space/>) - 探索. Creator: deyvium. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/deyvium/status/2132133088125931774>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L798>)
+- [Sunridge Trail: The Sunwake Crossing](<https://quinn929.github.io/sunridge-trail/game/>) - Solar-powered vehicle expedition through a stylized valley. Creator: yun qu. AI: GPT-6.3 Astra. [AI evidence](<https://astra-games.ycombinator.com/g/sunridge-trail-the-sunwake-crossing-28a>) · [Source](<https://astra-games.ycombinator.com/g/sunridge-trail-the-sunwake-crossing-28a>)
 - [The Wandering House（开着会走路的房子）](<https://patch.gg/blendi/the-wandering-house>) - 探索. Creator: blendi. AI: GPT-6.3 Astra. [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L330>)
 - [The World Within](<https://the-world-within.toxicepoch.chatgpt.site/>) - Explore the city of Bellwether across four scales or try a short shift. Creator: Toxic Epoch. ChatGPT Sites. [AI evidence](<https://astra-games.ycombinator.com/g/the-world-within-27a>) · [Source](<https://astra-games.ycombinator.com/g/the-world-within-27a>)
 - [Torii: The Forgotten Shrine](<https://afterlight-and-torii.jack07240618.chatgpt.site/torii/>) - Exploration. Creator: 琉璃tile. AI: gpt-6.3-astra. ChatGPT Sites. [AI evidence](<https://x.com/jackQwe0724/status/2131800456435552457>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L12902>)
