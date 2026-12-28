@@ -2,7 +2,7 @@
 
 A public, human-readable collection of existing AI-assisted browser games, maintained by [Pewnio](https://pewnio.com).
 
-**903 game links** · **189 ChatGPT Sites links** · Updated 2026-12-28
+**907 game links** · **189 ChatGPT Sites links** · Updated 2026-12-28
 
 [Play on Pewnio](https://pewnio.com) · [Contribute a game](CONTRIBUTING.md) · [Suggest an addition](https://github.com/Haizhilingyu/awesome-ai-games/issues/new)
 
@@ -10,13 +10,13 @@ A public, human-readable collection of existing AI-assisted browser games, maint
 
 - [Puzzle and Board Games (87)](#puzzle-and-board-games)
 - [Arcade and Casual (76)](#arcade-and-casual)
-- [Action and Combat (121)](#action-and-combat)
-- [Adventure and RPG (82)](#adventure-and-rpg)
+- [Action and Combat (122)](#action-and-combat)
+- [Adventure and RPG (83)](#adventure-and-rpg)
 - [Platformers and Parkour (28)](#platformers-and-parkour)
 - [Racing and Driving (119)](#racing-and-driving)
 - [Flight and Space (58)](#flight-and-space)
-- [Simulation and Management (97)](#simulation-and-management)
-- [Strategy and Defense (51)](#strategy-and-defense)
+- [Simulation and Management (98)](#simulation-and-management)
+- [Strategy and Defense (52)](#strategy-and-defense)
 - [Sports and Multiplayer (41)](#sports-and-multiplayer)
 - [Exploration and Sandbox (93)](#exploration-and-sandbox)
 - [Other Games (50)](#other-games)
@@ -237,6 +237,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Dead Signal（丧尸射击）](<https://deadsignalzombies.com/>) - 射击. Creator: Luke Stuart. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/Lukestuartai/status/2132687571327066265>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L2043>)
 - [Dead Tide · Kasumi Run](<https://dead-tide-kasumi-run.vercel.app/>) - 动作. Creator: AmirMušić. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/AmirMushich/status/2135098699131068844>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L5026>)
 - [Deep Court](<https://ogrodmichal.github.io/advent-of-slop-12-philosophers-fighting/>) - Fighting. Creator: OgrodMichal. AI: claude-fable-5.2. [AI evidence](<https://github.com/OgrodMichal/advent-of-slop-12-philosophers-fighting>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L9022>)
+- [Desk Battle](<https://desk-battle.vercel.app/>) - Desk-scale tactical battle with direct unit control. Creator: AmirMušić. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/AmirMushich/status/2136932909579923839>) · [Source](<https://aigame.news/en/games/desk-battle>)
 - [Downtown Stunts（破坏物理试玩场）](<https://name-downtown-stunts.finance501456.chatgpt.site>) - 破坏. Creator: ImagineArt\_X. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://x.com/ImagineArt_X/status/2131581983147048972>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L530>)
 - [DREADLINE](<https://dreadline.zavrenn.workers.dev/>) - Survive waves of zombies in an atmospheric town square. Creator: @zavrenn. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/zavrenn/status/2132203870604382409>) · [Source](<https://browsergaming.com/games/dreadline>)
 - [DRONE.IO — Proving Grounds](<https://drone-io.vercel.app/>) - Drone combat. Creator: Angello. AI: gpt-6-astra. [AI evidence](<https://x.com/OMASMohamad/status/2101830659358478516>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L1890>)
@@ -342,6 +343,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [EMBER DEEP](<https://jerryliu369.github.io/noita-benchmark/astra/>) - Destructible pixel-physics roguelike (noita-style). Creator: JerryLiu369. AI: gpt-6-astra. [AI evidence](<https://github.com/JerryLiu369/noita-benchmark/pull/3>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L1593>)
 - [EMBERDEEP](<https://jerryliu369.github.io/noita-benchmark/opus55/>) - Falling-sand roguelike. Creator: Noita AI Arena. AI: claude-opus-5.5. [AI evidence](<https://github.com/JerryLiu369/noita-benchmark>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L141>)
 - [Emberfall: The Hollow Below（像素风动作 RPG）](<https://emberfall-hollow-playtest.openai.chatgpt.site>) - RPG. Creator: Thomas Ricouard (@Dimillian). AI: GPT-6.3 Astra. ChatGPT Sites. [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L42>) · [Additional source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L4363>)
+- [FEVER DREAM](<https://www.insidethekumo.com/play/>) - Nighttime repair-themed horror and puzzle game. Creator: @insidethekumo. AI: Claude Opus. [AI evidence](<https://x.com/insidethekumo/status/2137506442496127231>) · [Source](<https://www.promptshipped.com/app/fever-dream-browser-horror-game-built-with-claude>)
 - [Finn（剧情游戏）](<https://www.samaote.com/game/finn/>) - 剧情. Creator: Sam Aoteman. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/samaote/status/2132839960680300790>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L2901>)
 - [Graveyard Shift](<https://zombies.ethanplus.ai/>) - Survival. Creator: ethanplusai. AI: claude-fable-5.2. [AI evidence](<https://github.com/ethanplusai/zombies>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L9075>)
 - [Gravity Weaver](<https://gravity-weaver.simonwhite050505.chatgpt.site/>) - Explore floating ruins and rebuild three bridges. Creator: simon white. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence / Source](<https://astra-games.ycombinator.com/g/gravity-weaver-24e>)
@@ -701,6 +703,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Stillwater Aquarium（养一缸鱼）](<https://stillwater-aquarium.vercel.app>) - 模拟. AI: GPT-6.3 Astra. [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L393>)
 - [Summit Valley](<https://www.playsummitvalley.com/>) - Management. Creator: Nat Eliason. AI: gpt-6.3-astra. [AI evidence](<https://x.com/nateliason/status/2131740942574973122>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L4379>)
 - [Sundrift](<https://wesche.com/lab/astra/boat-explorer/>) - Sailing exploration. Creator: Wësche. AI: gpt-6-astra. [AI evidence](<https://x.com/WescheNex1q/status/2100043868565561533>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L1814>)
+- [SUP Taxi Limassol](<https://suptaxi.summonsense.com/>) - Paddleboard passenger-taxi adventure along Limassol's waterfront. Creator: Mikhail Smirnov. AI: ChatGPT and Codex. [AI evidence](<https://astra-games.ycombinator.com/g/sup-taxi-limassol-28r>) · [Source](<https://astra-games.ycombinator.com/g/sup-taxi-limassol-28r>)
 - [The Courier](<https://zhgarylu.github.io/everyday-game/rider/>) - Delivery. Creator: zhgarylu. AI: claude-fable-5.2. [AI evidence](<https://github.com/zhgarylu/everyday-game>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L8671>)
 - [The Duke's Lawn](<https://cnvs.dev/opusmo/>) - Multiplayer simulator. Creator: Max Blade. AI: claude-opus-5.5. [AI evidence](<https://x.com/_MaxBlade/status/2102513817855094922>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L608>)
 - [The Free Game](<https://vale-dos-vinhedos.lucas579686.chatgpt.site/>) - Medieval village builder. Creator: Lucas Marques, from Shiva. AI: gpt-6-astra. ChatGPT Sites. [AI evidence](<https://x.com/LucasMarquesSv/status/2096772160404504583>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L1831>)
@@ -772,6 +775,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Underwritten](<https://underwritten.netlify.app/>) - Strategy. Creator: Marcus Rummler. AI: claude-opus-5.5. [AI evidence](<https://x.com/Marcus_Rummler/status/2104858733750976881>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L6721>)
 - [Vesper Rift](<https://vesper-rift.toxicepoch.chatgpt.site/play/>) - Real-time strategy with skirmishes, missions and ranked play. Creator: Toxic Epoch. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://astra-games.ycombinator.com/g/vesper-rift-237>) · [Source](<https://astra-games.ycombinator.com/g/vesper-rift-237>)
 - [Wilderland](<https://senko.net/vibecode-bench/2026/rts-gpt-6-astra.html>) - RTS. Creator: senko. AI: gpt-6-astra. [AI evidence](<https://senko.net/vibecode-bench/>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L2785>)
+- [X-Hero](<https://game.cuongnm.click/>) - Fantasy castle defense with campaign and co-op options. Creator: Manh Cuong. AI: Astra. [AI evidence](<https://astra-games.ycombinator.com/g/x-hero-28p>) · [Source](<https://astra-games.ycombinator.com/g/x-hero-28p>)
 - [前线指令 / Frontline Command](<https://fluffy-biscotti-dad318.netlify.app/>) - Modern-war rts. Creator: 嘟啊嘟. AI: gpt-6-astra. [AI evidence](<https://x.com/HDLhN783wtLkpPR/status/2097321360641122393>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L1659>)
 - [水浒点将录（联机策略页游）](<https://shuibo.mianbaoai.com/>) - 策略. Creator: 司徒K. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/situking/status/2133813550154211803>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L4332>)
 
