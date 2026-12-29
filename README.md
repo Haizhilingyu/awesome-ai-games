@@ -2,7 +2,7 @@
 
 A public, human-readable collection of existing AI-assisted browser games, maintained by [Pewnio](https://pewnio.com).
 
-**1008 game links** · **194 ChatGPT Sites links** · Updated 2026-12-29
+**1007 game links** · **194 ChatGPT Sites links** · Updated 2026-12-29
 
 [Play on Pewnio](https://pewnio.com) · [Contribute a game](CONTRIBUTING.md) · [Suggest an addition](https://github.com/Haizhilingyu/awesome-ai-games/issues/new)
 
@@ -17,7 +17,7 @@ A public, human-readable collection of existing AI-assisted browser games, maint
 - [Flight and Space (63)](#flight-and-space)
 - [Simulation and Management (107)](#simulation-and-management)
 - [Strategy and Defense (61)](#strategy-and-defense)
-- [Sports and Multiplayer (48)](#sports-and-multiplayer)
+- [Sports and Multiplayer (47)](#sports-and-multiplayer)
 - [Exploration and Sandbox (103)](#exploration-and-sandbox)
 - [Other Games (50)](#other-games)
 - [Sources and attribution](#sources-and-attribution)
@@ -865,7 +865,6 @@ This is a discovery collection, not a verified publishing queue. Most links have
 
 ## Sports and Multiplayer
 
-- [99, the football shirt numbers game](<https://1to99.pages.dev>) - Daily football trivia challenge matching players to shirt numbers from 1 through 99; optional paid extras. Creator: @lnstantFoot. [Creator post](<https://x.com/lnstantFoot/status/2137614380556792070>) · [Source](<https://gameslop.live/games/99-the-football-shirt-numbers-game>)
 - [Balote](<https://pixelplays.games/balote/>) - Bocce. Creator: Amir Mushich. AI: claude-opus-5.5. [AI evidence](<https://x.com/AmirMushich/status/2116509069477621819>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L11341>)
 - [Bicycle Kicks（4v4街机足球）](<https://bicycle-kicks-e179jl.uat.rive.to/>) - 足球. Creator: Guido Rosso. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/guidorosso/status/2133612583173423566>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L4259>)
 - [BLUE VELOCITY](<https://bluevelocity.vercel.app/>) - Explore islands and race a jet ski through timed buoy courses. Creator: @ajay_2512x. AI: Claude Opus 5.6. [AI evidence](<https://x.com/ajay_2512x/status/2135283456213131576>) · [Source](<https://browsergaming.com/games/blue-velocity>)
