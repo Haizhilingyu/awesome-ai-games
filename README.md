@@ -2,7 +2,7 @@
 
 A public, human-readable collection of existing AI-assisted browser games, maintained by [Pewnio](https://pewnio.com).
 
-**1276 game links** · **250 ChatGPT Sites links** · Updated 2026-12-31
+**1281 game links** · **252 ChatGPT Sites links** · Updated 2026-12-31
 
 [Play on Pewnio](https://pewnio.com) · [Contribute a game](CONTRIBUTING.md) · [Suggest an addition](https://github.com/Haizhilingyu/awesome-ai-games/issues/new)
 
@@ -11,14 +11,14 @@ A public, human-readable collection of existing AI-assisted browser games, maint
 - [Puzzle and Board Games (122)](#puzzle-and-board-games)
 - [Arcade and Casual (117)](#arcade-and-casual)
 - [Action and Combat (173)](#action-and-combat)
-- [Adventure and RPG (134)](#adventure-and-rpg)
-- [Platformers and Parkour (34)](#platformers-and-parkour)
-- [Racing and Driving (166)](#racing-and-driving)
+- [Adventure and RPG (135)](#adventure-and-rpg)
+- [Platformers and Parkour (35)](#platformers-and-parkour)
+- [Racing and Driving (168)](#racing-and-driving)
 - [Flight and Space (76)](#flight-and-space)
 - [Simulation and Management (132)](#simulation-and-management)
 - [Strategy and Defense (68)](#strategy-and-defense)
 - [Sports and Multiplayer (76)](#sports-and-multiplayer)
-- [Exploration and Sandbox (128)](#exploration-and-sandbox)
+- [Exploration and Sandbox (129)](#exploration-and-sandbox)
 - [Other Games (50)](#other-games)
 - [Sources and attribution](#sources-and-attribution)
 - [Contributing](#contributing)
@@ -530,6 +530,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Reel Delve](<https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game5/index.html>) - Dungeon crawler. Creator: shioa2006-game. AI: claude-fable-5.2. [AI evidence](<https://github.com/shioa2006-game/ONE_PROMPT_WORLDS>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L8125>)
 - [Saltlight](<https://saltlight.veltor.space>) - Sail and explore dark lighthouses in an open-sea adventure. Creator: Finn. AI: Claude Opus 5.6. URL checked (HTTP 200); not playtested. [AI evidence](<https://x.com/F1nn_2010/status/2136994858925482376>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml>)
 - [Saltwake: The Drowned Abbey](<https://chojondocho.github.io/single-html-game-bench/codex-gpt-6-2-astra-max.html>) - Horror. Creator: chojondocho. AI: gpt-6.2-astra. [AI evidence](<https://github.com/chojondocho/single-html-game-bench>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L9154>)
+- [Sami & Bip: Courier Circuit](<https://sami-bip-courier-circuit.splendidcloud128.chatgpt.site/>) - An engineering adventure across eight towns, building cable routes and bringing Turbo home. Creator: GUIR Dallel. AI: Astra 6.3 (creator disclosure). ChatGPT Sites. [Source](<https://astra-games.ycombinator.com/g/sami-bip-courier-circuit-2pp>)
 - [Sandwake: Rise of the Leviathan](<https://sandwake-e947bd20b26c.vercel.app/>) - Summon, mount and steer a giant sandworm through desert courses. Creator: Ashwani Kottapalli. AI: GPT-6.3 Astra. [AI evidence](<https://astra-games.ycombinator.com/g/sandwake-rise-of-the-leviathan-2lf>) · [Source](<https://astra-games.ycombinator.com/g/sandwake-rise-of-the-leviathan-2lf>)
 - [Scrape While It Sleeps](<https://opengame.io/g/rhb4ghry9z>) - Timing-based winter bus adventure with multiple endings. Creator: Starwhisk Post. AI: Codex. [AI evidence](<https://aigame.news/en/games/scrape-while-it-sleeps>) · [Source](<https://aigame.news/en/games/scrape-while-it-sleeps>)
 - [Semester Rush](<https://r4hul-s3thi.github.io/semester-rush/>) - Early campus-themed browser game prototype. Creator: Rahul Sethi. AI: GPT-6.3 Astra. URL checked (HTTP 200); not playtested. [AI evidence](<https://x.com/RsInd5/status/2137216279123730818>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml>)
@@ -612,6 +613,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Road to the Beaver · 寻找海狸之路](<https://potpc99.xyn14789632.chatgpt.site>) - Charge and release jumps to land on floating islands in a score-based platformer. Creator: @Overloading_7y. ChatGPT Sites. [AI evidence](<https://gameslop.live/games/road-to-the-beaver>) · [Source](<https://gameslop.live/games/road-to-the-beaver>)
 - [Rooftop Rush（楼顶跑酷）](<https://rooftop-rush-alpha.vercel.app/>) - 跑酷. Creator: Fox | Building with AI. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/foxnet2000/status/2132861241588900160>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L2841>)
 - [Sky Hop](<https://atharva-729.github.io/claude-makes-games/runs/L1/fable-careful/>) - Platformer. Creator: atharva-729. AI: claude-fable-5.2. [AI evidence](<https://github.com/atharva-729/claude-makes-games>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L11450>)
+- [Skyrise: The Last Climb](<https://parkour-9wq3.vercel.app/>) - First-person parkour up a construction tower with day and night challenges. Creator: Mohan V. AI: Astra (source attribution). [Source](<https://astra-games.ycombinator.com/g/skyrise-the-last-climb-2po>)
 - [The Fox Cub and the Fiery Acorn](<https://sashatchersunov6-rgb.github.io/lisenok-game/>) - Platformer. Creator: sashatchersunov6-rgb. AI: claude-fable-5.2. [AI evidence](<https://github.com/sashatchersunov6-rgb/lisenok-game>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L9102>)
 - [Tide Engine（无尽跑酷）](<https://tideengine.vearah.com>) - 跑酷. Creator: Adams. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/AstriumDesign/status/2133379491368247591>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L3671>)
 - [Tidebound: Sunshard Isles](<https://tidebound-sunshard-isles.tweedychaff128.chatgpt.site/>) - 平台. Creator: Ark. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://x.com/quimedesu/status/2132548653008953793>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L2400>)
@@ -658,6 +660,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Coast Rush（海岸竞速）](<https://coastrushplay.com/>) - 竞速. Creator: Bilal Karim. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/Bilalkarim253/status/2132867346511323259>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L2987>)
 - [Cold Smoke](<https://cold-smoke-game.vercel.app>) - Snowmobile races in a Wyoming mountain landscape. Creator: AIPlay. AI: Claude Opus 5.6. URL checked (HTTP 200); not playtested. [AI evidence](<https://x.com/vik_phx/status/2136303134100083165>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml>)
 - [Copa do Farol](<https://copa-do-farol-sete-mares.vercel.app/>) - Portuguese-language island kart races with solo and group modes. Creator: Luiz Tizatto. AI: GPT-6.3 Astra. [AI evidence](<https://astra-games.ycombinator.com/g/copa-do-farol-2ji>) · [Source](<https://astra-games.ycombinator.com/g/copa-do-farol-2ji>)
+- [Costa Vela](<https://sloptopia.gooooooooor.chatgpt.site/games/costa-vela>) - Coastal open-world driving with landmarks, jumps, drifting and a city map. Creator: @breadswort83287. AI: GPT-6.3 Astra (source attribution). ChatGPT Sites. [AI evidence](<https://x.com/breadswort83287/status/2138435870353183075>) · [Source](<https://github.com/TripoGrowthLab/awesome-astra-6-3-games/blob/0668ca58d9f4cce0da8ba74124b2437ab3ab14e9/README.md>)
 - [Crash Quota](<https://smashi.app/arcade/crash-quota-fable/>) - Driving. Creator: Mythfinity. AI: claude-fable-5.2. [AI evidence](<https://github.com/Mythfinity/crash-quota-fable>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L8996>)
 - [Degen Kart](<https://degen-kart.whiteboot8193.chatgpt.site>) - Rocket-chair racing in short rounds; creator notes X sign-in for multiplayer. Creator: Satty🍕. AI: GPT-6.3 Astra. ChatGPT Sites. URL checked (HTTP 200); not playtested. [AI evidence](<https://x.com/SattyEth/status/2135321998427369963>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml>)
 - [Desert Rave](<https://evloong-desert-rave.crdc95k4nj.chatgpt.site/?track=canyon&lang=en&sky=canyon-sun>) - Desert car racing with daytime and nighttime events. Creator: li zhen. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://astra-games.ycombinator.com/g/desert-rave-258>) · [Source](<https://astra-games.ycombinator.com/g/desert-rave-258>)
@@ -713,6 +716,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Natsumichi](<https://paste.page/natsumichigame>) - Drive and walk through a Japanese countryside setting with adjustable weather and a photo mode. Creator: @valasellis. AI: GPT-6.3 Astra. [AI evidence](<https://www.tripo3d.ai/3d-ai-slop/natsumichi-2138021986387337403>) · [Source](<https://github.com/TripoGrowthLab/awesome-astra-6-3-games>)
 - [Navidad con Berta](<https://navidad-con-berta.andrewbushek.chatgpt.site/>) - Holiday-themed coastal drive with timed and relaxed modes. Creator: Andrew Bushek. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://astra-games.ycombinator.com/g/navidad-con-berta-25k>) · [Source](<https://astra-games.ycombinator.com/g/navidad-con-berta-25k>)
 - [Neon Wake — Dubai Coast](<https://neonwake.ethraship.com/>) - Boat racing. Creator: Captain M1K. AI: gpt-6-astra. [AI evidence](<https://x.com/captain_m1k/status/2098310479714369926>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L1503>)
+- [New Year World: Midnight Run](<https://game-hazel-iota.vercel.app/>) - Race a goat-powered sleigh through 31 stars above two islands. Creator: Kris Anfalova. AI: Astra (source attribution). [Source](<https://astra-games.ycombinator.com/g/new-year-world-midnight-run-2pn>)
 - [Night Cruise](<https://aff.laurgrowth.com/night-cruise/>) - Timed nighttime driving challenges on rain-soaked roads. Creator: Laur. AI: Claude Opus 5.6. URL checked (HTTP 200); not playtested. [AI evidence](<https://x.com/laurgrowth/status/2135405034997506299>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml>)
 - [Nightline · Coast Drive（海岸驾驶）](<https://nightline-coast-drive.basicdough1.chatgpt.site/>) - 驾驶. Creator: Morax. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://x.com/Morax_Hub/status/2133184325386441114>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L3228>)
 - [Nightshift: The Last Drop](<https://nightshift-arena.vercel.app/>) - Driving. Creator: anu. AI: gpt-6-astra. [AI evidence](<https://x.com/svector_eth/status/2096182841813955029>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L13166>)
@@ -1253,6 +1257,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Solstice Lantern Drift（灯笼漂流）](<https://solstice-lantern-drift.multiballer.chatgpt.site/>) - 独立游戏. Creator: Alex Gopoian. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://x.com/HumblyAlex/status/2132134906192863515>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L1756>)
 - [Starcream（暗能量与中子星探索）](<https://starcream.space/>) - 探索. Creator: deyvium. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/deyvium/status/2132133088125931774>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L798>)
 - [Sunridge Trail: The Sunwake Crossing](<https://quinn929.github.io/sunridge-trail/game/>) - Solar-powered vehicle expedition through a stylized valley. Creator: yun qu. AI: GPT-6.3 Astra. [AI evidence](<https://astra-games.ycombinator.com/g/sunridge-trail-the-sunwake-crossing-28a>) · [Source](<https://astra-games.ycombinator.com/g/sunridge-trail-the-sunwake-crossing-28a>)
+- [The Butterfly Effect](<https://ashishjha.ai/games/butterfly-effect>) - Fly through a valley and use wingbeats to awaken flowers. Creator: Ashish Jha. AI: Astra (source attribution). [Source](<https://astra-games.ycombinator.com/g/the-butterfly-effect-2pw>)
 - [The Clockwork Cosmos](<https://3d-6point3astra.mq1218.top/?lang=en>) - Explore a Song-dynasty river city and interact with its astronomical clock and craft activities. Creator: 我心总难眠. AI: GPT-6.3 Astra. [AI evidence](<https://astra-games.ycombinator.com/g/the-clockwork-cosmos-2lh>) · [Source](<https://astra-games.ycombinator.com/g/the-clockwork-cosmos-2lh>)
 - [The Kiss · Gustav Klimt](<https://the-kiss.msebastianb.chatgpt.site>) - Guide a leaf through a golden landscape inspired by Klimt's painting. Creator: @DenseModel. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://gameslop.live/games/the-kiss>) · [Source](<https://gameslop.live/games/the-kiss>)
 - [The Last Residence](<https://the-last-residence.pages.dev/>) - Explore a futuristic art deco apartment above a sand-covered city. Creator: Kensei. AI: Claude Opus 5.6. [AI evidence](<https://x.com/0xKense1/status/2137548524577292743>) · [Source](<https://browsergaming.com/games/the-last-residence>)
