@@ -2,7 +2,7 @@
 
 A public, human-readable collection of existing AI-assisted browser games, maintained by [Pewnio](https://pewnio.com).
 
-**1353 game links** · **265 ChatGPT Sites links** · Updated 2027-01-01
+**1356 game links** · **267 ChatGPT Sites links** · Updated 2027-01-01
 
 [Play on Pewnio](https://pewnio.com) · [Contribute a game](CONTRIBUTING.md) · [Suggest an addition](https://github.com/Haizhilingyu/awesome-ai-games/issues/new)
 
@@ -10,14 +10,14 @@ A public, human-readable collection of existing AI-assisted browser games, maint
 
 - [Puzzle and Board Games (126)](#puzzle-and-board-games)
 - [Arcade and Casual (126)](#arcade-and-casual)
-- [Action and Combat (178)](#action-and-combat)
-- [Adventure and RPG (150)](#adventure-and-rpg)
+- [Action and Combat (179)](#action-and-combat)
+- [Adventure and RPG (151)](#adventure-and-rpg)
 - [Platformers and Parkour (37)](#platformers-and-parkour)
 - [Racing and Driving (179)](#racing-and-driving)
 - [Flight and Space (79)](#flight-and-space)
 - [Simulation and Management (138)](#simulation-and-management)
 - [Strategy and Defense (74)](#strategy-and-defense)
-- [Sports and Multiplayer (82)](#sports-and-multiplayer)
+- [Sports and Multiplayer (83)](#sports-and-multiplayer)
 - [Exploration and Sandbox (134)](#exploration-and-sandbox)
 - [Other Games (50)](#other-games)
 - [Sources and attribution](#sources-and-attribution)
@@ -415,6 +415,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Rogue Signal](<https://rs.devsecai.sh/>) - Shooter. Creator: Devsec AI. AI: gpt-6.3-astra. [AI evidence](<https://x.com/devsec_ai/status/2131572938478616877>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L4499>)
 - [Saltline Brawl](<https://smashi.app/arcade/saltline-brawl-fable/>) - Beat ’em up. Creator: Mythfinity. AI: claude-fable-5.2. [AI evidence](<https://github.com/Mythfinity/saltline-brawl-fable>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L11172>)
 - [Scrapsmith](<https://scrapsmith.xyz/play/>) - A bullet-hell puzzle game. Creator: wigguno. AI: Claude. [AI evidence](<https://www.reddit.com/r/ClaudeGameDev/comments/1ytbf9k/feedback_friday_december_25_2026_share_your/>) · [Source](<https://scrapsmith.xyz/play/>)
+- [Senapati: Battle for Surajgarh](<https://senapati.engagingcrab512.chatgpt.site/>) - Third-person fortress siege game with a commander and allied soldiers. Creator: Anand hirani. AI: Astra. ChatGPT Sites. [AI evidence](<https://astra-games.ycombinator.com/g/senapati-battle-for-surajgarh-2ve>) · [Source](<https://astra-games.ycombinator.com/g/senapati-battle-for-surajgarh-2ve>)
 - [Shadow Arena](<https://shadow-war-1.cloud.run/>) - Fighting. Creator: KrivOne | AI. AI: gemini-4-neon. [AI evidence](<https://x.com/KrivOnee/status/2127508106892755325>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L5298>)
 - [SILK & CHROME（艺伎格斗）](<https://silk-and-chrome.auburnclay16.chatgpt.site/>) - 格斗. Creator: Carlos Corrales. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://x.com/_ccorrales_/status/2132575095511982554>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L2268>)
 - [Six Shot Sheriff（六枪警长）](<https://sixshotsheriff.com/>) - 射击. Creator: Chong-U. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/chongdashu/status/2131715650477584773>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L762>)
@@ -480,6 +481,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Ashes of Devotion](<https://patch.gg/games/tannic-apolo/ashes-of-devotion-2>) - Escort a companion across a ruined world in a survival adventure. Creator: SANSKAR KHARE. AI: GPT-6.3 Astra. URL checked (HTTP 200); not playtested. [AI evidence](<https://x.com/Sanskarkhare7/status/2137939191527063617>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/1187e499d4b604c43439a15fc921f5e5241caad3/games.yaml>)
 - [Astra Bloom](<https://astra-bloom.higgsfield.app/>) - Anime-style hero collection and adventure RPG. Creator: @fabled009. AI: Claude, Higgsfield. [AI evidence](<https://x.com/fabled009/status/2137612722455916935>) · [Source](<https://www.promptshipped.com/app/astra-bloom-anime-gacha-browser-game-vibe-coded>)
 - [Astral Wake](<https://astral-wake.vercel.app/>) - Explore a rain-soaked city and board a mysterious missing train. Creator: @rafaelrabl. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/rafaelrabl/status/2132416654755983829>) · [Source](<https://browsergaming.com/games/astral-wake>)
+- [Bellwake: The Flooded Belfry](<https://belfry.tiiny.site/>) - Navigate a submerged bell tower by skiff, using the bell's sound to reveal passages. Creator: udi ngethe. AI: Astra. [AI evidence](<https://astra-games.ycombinator.com/g/bellwake-the-flooded-belfry-2vf>) · [Source](<https://github.com/udirobert/belfry>)
 - [Below the Canopy](<https://playable.recentcroft8.chatgpt.site/demos/below-the-canopy/>) - Short first-person forest adventure demo. Creator: Максим Чернышов. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://astra-games.ycombinator.com/g/below-the-canopy-220>) · [Source](<https://astra-games.ycombinator.com/g/below-the-canopy-220>)
 - [Bog Wizards](<https://bogwizards.com/play/>) - Explore a whimsical 3D bog in solo or cooperative wizard parties. Creator: Chase Clingman. AI: GPT-6.3 Astra. URL checked (HTTP 200); not playtested. [AI evidence](<https://astra-games.ycombinator.com/g/bog-wizards-ef>) · [Source](<https://astra-games.ycombinator.com/g/bog-wizards-ef>)
 - [Bohmerwald Horror Hotel（旅馆场景）](<https://u-zastavky-3d.artistictang8.chatgpt.site/>) - 恐怖. Creator: Kryštof Kolar 🇨🇿. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://x.com/SRichtung/status/2132607735321563192>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L2765>)
@@ -1185,6 +1187,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Kite Crash](<https://kitecrash.com>) - Kiteboarding sports game with timed trick heats and replay sharing. Creator: Ivan. AI: GPT-6.3 Astra. URL checked (HTTP 200); not playtested. [AI evidence](<https://x.com/ivanacostarubio/status/2136109506463699253>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml>)
 - [Kitesurf](<https://kitesurf.deepusleepy.chatgpt.site/>) - Practice kiteboarding tricks and free-ride at a beach. Creator: @Deepusleepy. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://x.com/Deepusleepy/status/2136892547125612925>) · [Source](<https://browsergaming.com/games/kitesurf>)
 - [KNOCKOUT](<https://www.spawn.co/@samgcoder/knockout>) - Timed playground basketball challenge with successive opponents. Creator: @SamGCoder. AI: Claude Opus 5.6. [AI evidence](<https://x.com/SamGCoder/status/2136734581802058034>) · [Source](<https://browsergaming.com/games/knockout-samgcoder>)
+- [Lantern Race (双人点灯赛)](<https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=duo>) - Two players slide across separate ice boards to light lanterns before the 45-second timer expires. Creator: lihaopeng94-pixel. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://github.com/MartinDelophy/awesome-gpt-6-astra/issues/163>) · [Source](<https://github.com/MartinDelophy/awesome-gpt-6-astra/issues/163>)
 - [Late for Class](<https://lateforclassgame.com>) - Skate across campus, land tricks and try to reach class before the bell. Creator: Suraj Samaranayake. AI: Claude Opus 5.6. [AI evidence](<https://x.com/suraj3/status/2135475420976050569>) · [Source](<https://gameslop.live/games/late-for-class>)
 - [Liveblocks多人游戏](<https://liveblocks.io/examples/transport-game/nextjs-transport-game/preview?dub_id=0LbQPgV32izFpeC0>) - 联机. Creator: Chris Nicholas. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/ctnicholasdev/status/2133212898059301289>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L3319>)
 - [Loose Thread](<https://jasonmichalas.github.io/loose-thread/>) - Timed horse-riding course across moving mammoths. Creator: JasonMich. [AI evidence](<https://browsergaming.com/games/loose-thread/>) · [Source](<https://browsergaming.com/games/loose-thread/>)
