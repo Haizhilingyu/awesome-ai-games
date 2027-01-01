@@ -2,23 +2,23 @@
 
 A public, human-readable collection of existing AI-assisted browser games, maintained by [Pewnio](https://pewnio.com).
 
-**1374 game links** · **273 ChatGPT Sites links** · Updated 2027-01-01
+**1380 game links** · **274 ChatGPT Sites links** · Updated 2027-01-01
 
 [Play on Pewnio](https://pewnio.com) · [Contribute a game](CONTRIBUTING.md) · [Suggest an addition](https://github.com/Haizhilingyu/awesome-ai-games/issues/new)
 
 ## Contents
 
-- [Puzzle and Board Games (127)](#puzzle-and-board-games)
-- [Arcade and Casual (127)](#arcade-and-casual)
+- [Puzzle and Board Games (128)](#puzzle-and-board-games)
+- [Arcade and Casual (128)](#arcade-and-casual)
 - [Action and Combat (184)](#action-and-combat)
-- [Adventure and RPG (155)](#adventure-and-rpg)
+- [Adventure and RPG (156)](#adventure-and-rpg)
 - [Platformers and Parkour (38)](#platformers-and-parkour)
 - [Racing and Driving (183)](#racing-and-driving)
 - [Flight and Space (79)](#flight-and-space)
 - [Simulation and Management (139)](#simulation-and-management)
-- [Strategy and Defense (74)](#strategy-and-defense)
+- [Strategy and Defense (76)](#strategy-and-defense)
 - [Sports and Multiplayer (84)](#sports-and-multiplayer)
-- [Exploration and Sandbox (134)](#exploration-and-sandbox)
+- [Exploration and Sandbox (135)](#exploration-and-sandbox)
 - [Other Games (50)](#other-games)
 - [Sources and attribution](#sources-and-attribution)
 - [Contributing](#contributing)
@@ -74,6 +74,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Kestrel](<https://kestrel.gg/>) - Daily crosswords with solo racing and shared-grid co-op. Creator: epanastasi. AI: Claude. [AI evidence](<https://news.ycombinator.com/item?id=51041004>) · [Source](<https://missumai.com/p/kestrel>)
 - [Keyflow](<https://keyfloow.netlify.app/>) - Typing. Creator: Hassan Horbane. AI: gpt-6.3-astra. [AI evidence](<https://x.com/hassanhorbane/status/2131917626687336501>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L12935>)
 - [Knight: A Study in Movement](<https://miaai-lab.github.io/GPT-6-Astra-100-HTML-Files/066-knights-tour.html>) - Puzzle. Creator: MiaAI-Lab. AI: gpt-6-astra. [AI evidence](<https://github.com/MiaAI-Lab/GPT-6-Astra-100-HTML-Files>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L11619>)
+- [Kolam: The First Morning](<https://www.suryakasturi.com/f2/kolam/index.html>) - Learn and draw traditional courtyard patterns with tracing guides, a story and a notebook. Creator: Surya Kasturi. AI: GPT-6.3 Astra. [AI evidence](<https://astra-games.ycombinator.com/g/kolam-the-first-morning-2xv>) · [Source](<https://astra-games.ycombinator.com/g/kolam-the-first-morning-2xv>)
 - [Labyrinthos](<https://miaai-lab.github.io/Claude-Opus-5.5-100-HTML-Files/033-stone-labyrinth.html>) - Maze. Creator: MiaAI-Lab. AI: claude-opus-5.5. [AI evidence](<https://github.com/MiaAI-Lab/Claude-Opus-5.5-100-HTML-Files>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L11567>)
 - [Lantern Festival Loop](<https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game10/index.html>) - Matching. Creator: shioa2006-game. AI: claude-opus-5.5. [AI evidence](<https://github.com/shioa2006-game/ONE_PROMPT_WORLDS>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L8195>)
 - [Lantern House](<https://glow-cosmic-otter-sand.grok.me/>) - Mystery deduction puzzle matching guests, locations, objects and times. Creator: @curtisdkruger. AI: Grok. [AI evidence](<https://www.promptshipped.com/app/lantern-house-murder-mystery-logic-puzzle-built-with-grok>) · [Source](<https://www.promptshipped.com/app/lantern-house-murder-mystery-logic-puzzle-built-with-grok>)
@@ -248,6 +249,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Otterly Guilty](<https://www.woodxbt.xyz/otter>) - Guide an otter carrying fruit through markets while dodging geese. Creator: wood. AI: Claude Opus 5.6. [AI evidence](<https://browsergaming.com/games/otterly-guilty>) · [Source](<https://browsergaming.com/games/otterly-guilty>)
 - [Oz Breakdance](<https://satriodewantono.com/breakdance/>) - Timed dance/arcade. Creator: Satrio Dewantono. AI: gpt-6-astra. [AI evidence](<https://x.com/satrio_d/status/2096022866097758500>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L1318>)
 - [Paku Paku Planet](<https://paku-planet-8fq.steady-tick-1548.chatgpt.site/>) - Arcade. Creator: 安藤｜Google検索広告とLP改善. AI: gpt-6.3-astra. ChatGPT Sites. [AI evidence](<https://x.com/e1BUJFuLHs35830/status/2131681116440719707>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L6811>)
+- [Pen Fight](<https://ashishjha.ai/games/pen-fight>) - Flick pens across a classroom desk and knock the other pen off in solo or pass-and-play mode. Creator: Ashish Jha. AI: GPT-6.3 Astra. [AI evidence](<https://astra-games.ycombinator.com/g/pen-fight-2xk>) · [Source](<https://astra-games.ycombinator.com/g/pen-fight-2xk>)
 - [Planet Forest](<https://www.spawn.co/@samgcoder/planet-forest>) - Plant trees on a revolving planet to create a musical garden. Creator: @SamGCoder. AI: Claude Opus 5.6. [AI evidence](<https://x.com/SamGCoder/status/2138778420020723776>) · [Source](<https://www.promptshipped.com/app/planet-forest-relaxing-music-game-built-with-claude>)
 - [plus one](<https://plus-one.cantem.fr/>) - A short one-button incremental game with narrative choices about the singularity. Creator: InterestingPolicy464. AI: Claude. [AI evidence](<https://www.reddit.com/r/ClaudeGameDev/comments/1yrfga5/i_asked_claude_for_a_game_that_makes_us_feel_the/>) · [Source](<https://github.com/cantem-org/plus-one>)
 - [POND FLAP（青蛙穿缝）](<https://dock-or-crash.pages.dev/ep60/>) - 休闲. Creator: ちょびっツ. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/Chobits_____/status/2132561536166359538>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L2513>)
@@ -483,6 +485,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Afterviel](<https://afterviel.vercel.app/>) - An RPG about rediscovering a lost past across 20 chapters. Creator: Joshua (@oxgeek). AI: GPT-6.3 Astra. [AI evidence](<https://browsergaming.com/games/afterviel>) · [Source](<https://browsergaming.com/games/afterviel>)
 - [Again: The Pelican Test](<https://again-the-pelican-test.vercel.app/>) - Horror. Creator: Piko. AI: gpt-6.3-astra. [AI evidence](<https://x.com/PikoCosmicPanda/status/2131619270828454092>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L5042>)
 - [Alice's Adventures in Wonderland](<https://alice-wonderland-toxic-epoch.toxicepoch.chatgpt.site/>) - Chapter-based 3D adventure through Wonderland. Creator: Toxic Epoch. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://astra-games.ycombinator.com/g/alice-s-adventures-in-wonderland-28k>) · [Source](<https://astra-games.ycombinator.com/g/alice-s-adventures-in-wonderland-28k>)
+- [Arjuna: One Arrow](<https://arjuna-one-arrow.moderntune256.chatgpt.site/>) - Follow Arjuna through a six-chapter mythological adventure with archery challenges. Creator: Robbin Singh. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://astra-games.ycombinator.com/g/arjuna-one-arrow-2xn>) · [Source](<https://astra-games.ycombinator.com/g/arjuna-one-arrow-2xn>)
 - [Ashen Bell III（骑龙中世纪RPG）](<https://ashen-bell-iii.tokengremlin.chatgpt.site/>) - RPG. Creator: Token Gremlin. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://x.com/TokenGremlin/status/2133285790893633568>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L3612>)
 - [Ashen Pass（类只狼）](<https://ashenpass.com/>) - RPG. Creator: Daniel Nguyen. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/daniel_nguyenx/status/2132135005736579397>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L1669>)
 - [Ashes of Devotion](<https://patch.gg/games/tannic-apolo/ashes-of-devotion-2>) - Escort a companion across a ruined world in a survival adventure. Creator: SANSKAR KHARE. AI: GPT-6.3 Astra. URL checked (HTTP 200); not playtested. [AI evidence](<https://x.com/Sanskarkhare7/status/2137939191527063617>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/1187e499d4b604c43439a15fc921f5e5241caad3/games.yaml>)
@@ -1117,6 +1120,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Eightfall](<https://brinehearth.kavela.app/>) - Draft fighters, arrange a team and compete in automatic battles. Creator: Yong. AI: Claude Opus 5.6. [AI evidence](<https://browsergaming.com/games/eightfall>) · [Source](<https://browsergaming.com/games/eightfall>)
 - [Everdawn · Isles of Invention](<https://everdawn-isles.filipe.chatgpt.site/>) - Develop an island civilization across six ages in a turn-based multiplayer game. Creator: @filipe_almeida. AI: GPT-6.3 Astra; Codex. ChatGPT Sites. [AI evidence](<https://x.com/filipe_almeida/status/2138703522346725425>) · [Source](<https://www.promptshipped.com/app/everdawn-multiplayer-strategy-game-built-with-codex>)
 - [FLOP CLUB](<https://bubucn.com/ai-model-evals/flop-club/game/index.html>) - Diving/trick sports. Creator: Bubu. AI: gpt-6-astra. [AI evidence](<https://x.com/BubuStd/status/2096402783805354091>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L1356>)
+- [Flux Automata](<https://fyat-lux-production.up.railway.app/>) - Place terrain cards and move units to capture a rival Shard; public desktop playtest with a guided duel. Creator: lukesionkira. AI: OpenAI Codex. [AI evidence](<https://github.com/lukesionkira/flux-automata-playtest#development>) · [Source](<https://github.com/Haizhilingyu/awesome-ai-games/issues/7>)
 - [Fogbound Frontier](<https://senko.net/vibecode-bench/2026/rts-opus-5.5.html>) - Real-time strategy. Creator: senko. AI: claude-opus-5.5. [AI evidence](<https://senko.net/vibecode-bench/>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L562>)
 - [Iron Atlas](<https://ironatlas.grok.me/>) - Real-time fictional global strategy with economy and diplomacy. Creator: @DrKavarga. AI: Grok. [AI evidence](<https://x.com/DrKavarga/status/2137704269684031525>) · [Source](<https://www.promptshipped.com/app/iron-atlas-world-war-strategy-game-built-with-grok>)
 - [IRON BASTION / 钢铁防线](<https://iron-bastion.zecoba.workers.dev/>) - 3d tower defense. Creator: chat01.ai. AI: gpt-6-astra. [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L1714>)
@@ -1153,6 +1157,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [The Multiplication Shogun](<https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game14/index.html>) - Strategy. Creator: shioa2006-game. AI: claude-opus-5.5. [AI evidence](<https://github.com/shioa2006-game/ONE_PROMPT_WORLDS>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L8251>)
 - [The Windcock Guild](<https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game21/index.html>) - Tactics. Creator: shioa2006-game. AI: claude-opus-5.5. [AI evidence](<https://github.com/shioa2006-game/ONE_PROMPT_WORLDS>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L8349>)
 - [Theogony](<https://theogony.app/>) - Command a group of units in skirmishes on a globe world. Creator: Michael Crescenzo. [AI evidence](<https://astra-games.ycombinator.com/g/theogony-26y>) · [Source](<https://astra-games.ycombinator.com/g/theogony-26y>)
+- [Tide of Legions](<https://saturas89.itch.io/tide-of-legions>) - Build an ancient army and deploy buildings and troops in real-time battles; in development. Creator: Saturas89. AI: Claude. [AI evidence](<https://saturas89.itch.io/tide-of-legions>) · [Source](<https://github.com/Haizhilingyu/awesome-ai-games/issues/6>)
 - [To the Stargazer’s Terrace](<https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game19/index.html>) - Tactics. Creator: shioa2006-game. AI: claude-opus-5.5. [AI evidence](<https://github.com/shioa2006-game/ONE_PROMPT_WORLDS>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L8321>)
 - [Underwritten](<https://underwritten.netlify.app/>) - Strategy. Creator: Marcus Rummler. AI: claude-opus-5.5. [AI evidence](<https://x.com/Marcus_Rummler/status/2104858733750976881>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L6721>)
 - [Vesper Rift](<https://vesper-rift.toxicepoch.chatgpt.site/play/>) - Real-time strategy with skirmishes, missions and ranked play. Creator: Toxic Epoch. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://astra-games.ycombinator.com/g/vesper-rift-237>) · [Source](<https://astra-games.ycombinator.com/g/vesper-rift-237>)
@@ -1325,6 +1330,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Planet Builder](<https://spawnlobby.com/games/902c5ce9-e1f6-4109-814a-b7a939e1d16e>) - Shape terrain and waterways in story and sandbox modes. Guest access is advertised during a limited promotion. Creator: Brent Kirchgasler. AI: GPT-6.3 Astra. URL checked (HTTP 200); not playtested. [AI evidence](<https://astra-games.ycombinator.com/g/planet-builder-2os>) · [Source](<https://astra-games.ycombinator.com/g/planet-builder-2os>)
 - [Play De Claude](<https://play-de-claude.vercel.app/>) - Isometric exploration. Creator: Anish Acharya. AI: claude-opus-5.5. [AI evidence](<https://x.com/illscience/status/2102913284190220421>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L755>)
 - [Pocket Solstice](<https://pocket-solstice-snow.augustinepsych.chatgpt.site/>) - Explore a winter village and a miniature desert in search of a fallen star. Creator: A J. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://astra-games.ycombinator.com/g/pocket-solstice-21q>) · [Source](<https://astra-games.ycombinator.com/g/pocket-solstice-21q>)
+- [Pompeii 79: Before the Ash](<https://pompeii-79.pages.dev/>) - Explore a reconstructed Roman city with a map, journal and inscriptions. Creator: Kirito FF. AI: GPT-6.3 Astra. [AI evidence](<https://astra-games.ycombinator.com/g/pompeii-79-before-the-ash-2xo>) · [Source](<https://astra-games.ycombinator.com/g/pompeii-79-before-the-ash-2xo>)
 - [Port Solana（开放世界）](<https://rezait00.github.io/port-solana/>) - 探索. Creator: Rez. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/RezAIT00/status/2132096974149104007>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L1433>)
 - [Project Backdoor](<https://project-backdoor.dimillian.chatgpt.site/>) - Explore a procedurally extended 1986 neighborhood with an in-game camera. Creator: Thomas Ricouard. AI: Astra. ChatGPT Sites. URL checked (HTTP 200); not playtested. [AI evidence](<https://x.com/Dimillian/status/2136716269516726428>) · [Source](<https://browsergaming.com/games/project-backdoor/>)
 - [Prypiat · Polissia（潜行者风格）](<https://prypiat-polissia.branchingsorbet16.chatgpt.site/>) - 探索. Creator: maaksswell. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://x.com/maaksswell/status/2134239637606703264>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L4704>)
