@@ -2,21 +2,21 @@
 
 A public, human-readable collection of existing AI-assisted browser games, maintained by [Pewnio](https://pewnio.com).
 
-**1445 game links** · **284 ChatGPT Sites links** · Updated 2027-01-02
+**1453 game links** · **285 ChatGPT Sites links** · Updated 2027-01-02
 
 [Play on Pewnio](https://pewnio.com) · [Contribute a game](CONTRIBUTING.md) · [Suggest an addition](https://github.com/Haizhilingyu/awesome-ai-games/issues/new)
 
 ## Contents
 
-- [Puzzle and Board Games (132)](#puzzle-and-board-games)
+- [Puzzle and Board Games (133)](#puzzle-and-board-games)
 - [Arcade and Casual (133)](#arcade-and-casual)
-- [Action and Combat (194)](#action-and-combat)
-- [Adventure and RPG (161)](#adventure-and-rpg)
-- [Platformers and Parkour (41)](#platformers-and-parkour)
-- [Racing and Driving (192)](#racing-and-driving)
-- [Flight and Space (85)](#flight-and-space)
-- [Simulation and Management (147)](#simulation-and-management)
-- [Strategy and Defense (80)](#strategy-and-defense)
+- [Action and Combat (195)](#action-and-combat)
+- [Adventure and RPG (162)](#adventure-and-rpg)
+- [Platformers and Parkour (42)](#platformers-and-parkour)
+- [Racing and Driving (193)](#racing-and-driving)
+- [Flight and Space (86)](#flight-and-space)
+- [Simulation and Management (148)](#simulation-and-management)
+- [Strategy and Defense (81)](#strategy-and-defense)
 - [Sports and Multiplayer (89)](#sports-and-multiplayer)
 - [Exploration and Sandbox (141)](#exploration-and-sandbox)
 - [Other Games (50)](#other-games)
@@ -67,6 +67,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Falkenruh: The Winter Signal](<https://falkenruh-winter-signal.violetknot128.chatgpt.site/>) - Atmospheric 3D scene with a three-lantern lighting objective. Creator: Oleksandr Halytskyi. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://astra-games.ycombinator.com/g/falkenruh-the-winter-signal-28d>) · [Source](<https://astra-games.ycombinator.com/g/falkenruh-the-winter-signal-28d>)
 - [Fangcun Realms](<https://jerryliu369.github.io/43gg/?app=fangcun-realms>) - Board game. Creator: JerryLiu369. AI: claude-opus-5.5. [AI evidence](<https://github.com/JerryLiu369/43gg>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L11055>)
 - [Founder Killer](<https://madanchaollapark.github.io/proxy-fight-w27/>) - Hidden-role tabletop game about a corporate boardroom vote. Creator: Madan Chaolla Park. AI: GPT-6.3 Astra. [AI evidence](<https://astra-games.ycombinator.com/g/founder-killer-25n>) · [Source](<https://astra-games.ycombinator.com/g/founder-killer-25n>)
+- [Galaxy Milk Cat: The Far-Side Observatory](<https://wuge1481.github.io/galaxy-milk-cat-competition/>) - Explore a lunar station as a cat, redirect light with mirrors and gather star charts. Creator: 1481 Wuge. AI: GPT-6.3 Astra. URL checked (HTTP 200); not playtested. [AI evidence](<https://astra-games.ycombinator.com/g/galaxy-milk-cat-the-far-side-observatory-31g>) · [Source](<https://astra-games.ycombinator.com/g/galaxy-milk-cat-the-far-side-observatory-31g>)
 - [Ge mig sill!](<https://gkapusta.github.io/advent-of-slop-08-learning-languages/>) - Language game. Creator: gkapusta. AI: claude-fable-5.2. [AI evidence](<https://github.com/gkapusta/advent-of-slop-08-learning-languages>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L9062>)
 - [GeoPin](<https://playgeopin.netlify.app/>) - Geography. Creator: DreW. AI: claude-fable-5.2. [AI evidence](<https://x.com/devteamdrew/status/2128545012103418067>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L4348>)
 - [Glassfall](<https://www.spawn.co/@samgcoder/glassfall>) - Aim a refracting light beam at falling pieces of glass. Creator: @SamGCoder. AI: Claude Opus 5.6. [AI evidence](<https://x.com/SamGCoder/status/2138778420020723776>) · [Source](<https://www.promptshipped.com/app/glassfall-light-refraction-puzzle-game-built-with-claude>)
@@ -373,6 +374,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Echo of Ruin](<https://echo-of-ruin-junaid.junaid-gg.chatgpt.site/>) - Fight fantasy guardians alongside a time echo of your earlier actions. Creator: Junaid OP. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://astra-games.ycombinator.com/g/echo-of-ruin-2nl>) · [Source](<https://astra-games.ycombinator.com/g/echo-of-ruin-2nl>)
 - [Eight Fronts](<https://eight-fronts.vercel.app/>) - Run-and-gun. Creator: BubuAi. AI: gpt-6-astra. [AI evidence](<https://github.com/mike007jd/eightfront-3d>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L2712>)
 - [Emberdeep: The Lantern Keeper](<https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game3/index.html>) - Action RPG. Creator: shioa2006-game. AI: claude-fable-5.2. [AI evidence](<https://github.com/shioa2006-game/ONE_PROMPT_WORLDS>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L8097>)
+- [EMBERLINE](<https://computer.somethingbig.ai/>) - Fictional shooter running on a simulated console with an interactive hardware inspector. Creator: Matt Shumer. AI: Grok 5. URL checked (HTTP 200); not playtested. [AI evidence](<https://x.com/mattshumer_/status/2139241920048058639>) · [Source](<https://browsergaming.com/games/emberline>)
 - [Everything Eater（万物吞噬）](<https://everything-eater-3d.stunninglark33.chatgpt.site>) - 动作. AI: GPT-6.3 Astra. ChatGPT Sites. [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L556>)
 - [Exotherm（特效迭代）](<https://play.exotherm.app>) - 动作. Creator: Chris Rupp. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/HomeFreeHatGuy/status/2133395917118332981>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L3789>)
 - [Final Circle — Last Human](<https://outgunai.com/>) - Survive a shrinking arena in a single-player FPS against AI opponents. Creator: Jeremy. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/Jeremybtc/status/2138667023945302167>) · [Source](<https://browsergaming.com/games/final-circle>)
@@ -499,6 +501,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 
 ## Adventure and RPG
 
+- [A Coin in Hand](<https://a-coin-in-hand.culaliya-877.workers.dev/>) - Trade for a rug and follow a hidden map through a bazaar adventure with two endings. Creator: Lele Wu. AI: Codex. URL checked (HTTP 200); not playtested. [AI evidence](<https://astra-games.ycombinator.com/g/a-coin-in-hand-31j>) · [Source](<https://astra-games.ycombinator.com/g/a-coin-in-hand-31j>)
 - [A Dragon Under the Sky](<https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game36/index.html>) - Adventure. Creator: shioa2006-game. AI: gpt-6.3-astra. [AI evidence](<https://github.com/shioa2006-game/ONE_PROMPT_WORLDS>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L8517>)
 - [After You](<https://ashishjha.ai/games/after-you>) - Guide a sibling across river ice and revisit the consequences in a future city. Creator: Ashish Jha. AI: Astra (source attribution). URL checked (HTTP 200); not playtested. [AI evidence](<https://astra-games.ycombinator.com/g/after-you-2q4>) · [Source](<https://astra-games.ycombinator.com/g/after-you-2q4>)
 - [Afterviel](<https://afterviel.vercel.app/>) - An RPG about rediscovering a lost past across 20 chapters. Creator: Joshua (@oxgeek). AI: GPT-6.3 Astra. [AI evidence](<https://browsergaming.com/games/afterviel>) · [Source](<https://browsergaming.com/games/afterviel>)
@@ -664,6 +667,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 ## Platformers and Parkour
 
 - [Axis Drift](<https://axis-drift.tawnyhydrangea33.chatgpt.site/>) - Timed neon parkour with gravity switching and grappling. Creator: Jay. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://browsergaming.com/games/axis-drift/>) · [Source](<https://browsergaming.com/games/axis-drift/>)
+- [CHHAT Rooftop Parkour](<https://chhat-rooftop-run.tinklingaria128.chatgpt.site/>) - First-person rooftop parkour through Old Delhi, with timed runs and free roam. Creator: ClickVite Digital. AI: GPT-6.3 Astra. ChatGPT Sites. URL checked (HTTP 200); not playtested. [AI evidence](<https://astra-games.ycombinator.com/g/chhat-rooftop-parkour-31c>) · [Source](<https://astra-games.ycombinator.com/g/chhat-rooftop-parkour-31c>)
 - [Final Call](<https://vkhrystych.dev/ideas/final-call/>) - Race a suitcase through timed baggage belts, jumps and airport X-ray obstacles. Creator: Claudeyslav. AI: Claude Opus 5.6. [AI evidence](<https://github.com/vkhrystych/final-call/commits/main>) · [Source](<https://browsergaming.com/games/final-call-suitcase>)
 - [Giant Leap](<https://giant-leap.vercel.app/>) - Platformer. Creator: Marko Vineli. AI: claude-fable-5.2. [AI evidence](<https://x.com/handsher_NGU/status/2120287667141374212>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L3989>)
 - [Golden Gate World](<https://glowbom.com/apps/world/>) - Run and jump along San Francisco’s waterfront collecting markers. Creator: Jacob Ilin. AI: GPT-6.3 Astra. [AI evidence](<https://astra-games.ycombinator.com/g/golden-gate-world-2kd>) · [Source](<https://astra-games.ycombinator.com/g/golden-gate-world-2kd>)
@@ -837,6 +841,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Sayan Pass（计时赛）](<https://sayan-pass.beadedounce7.chatgpt.site/>) - 竞速. Creator: EgorBo. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://x.com/EgorBo/status/2134995686857023664>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L5156>)
 - [School Run（晨间接送）](<https://playschoolrun.com/>) - 驾驶. Creator: Anthony Wymond. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/anthonywymond/status/2133363783485771855>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L3876>)
 - [Seattle RC Park: Market Run](<https://seattle-rc-park-web.darrylbrown1.chatgpt.site/>) - Race miniature jet-assisted RC cars around Seattle market streets with time trials and free ride. Creator: Darryl Brown. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://astra-games.ycombinator.com/g/seattle-rc-park-market-run-2zi>) · [Source](<https://astra-games.ycombinator.com/g/seattle-rc-park-market-run-2zi>)
+- [SF No Hesi](<https://sfnohesi.vercel.app/>) - Arcade traffic-driving score challenge on a virtual San Francisco highway. Creator: Benedict Nursalim. AI: GPT-6.3 Astra. URL checked (HTTP 200); not playtested. [AI evidence](<https://astra-games.ycombinator.com/g/sf-no-hesi-318>) · [Source](<https://astra-games.ycombinator.com/g/sf-no-hesi-318>)
 - [Shibuya Afterglow（涩谷雨夜驾驶）](<https://sites.uravation.com/shibuya-afterglow>) - 竞速. Creator: すぐる | ChatGPTガチ勢 𝕏. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/SuguruKun_ai/status/2131953259095204072>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L874>)
 - [SHUTO: EDENFALL（赛博朋克开放世界赛车）](<https://shuto-edenfall.tokengremlin.chatgpt.site/>) - 竞速. Creator: Token Gremlin. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://x.com/TokenGremlin/status/2132062028676112460>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L722>)
 - [Sillage Snowboard](<https://sillage-snowboard.beadedgranola32.chatgpt.site/>) - 滑雪. Creator: glenn. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://x.com/nelgossem_/status/2134868072271921337>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L5289>)
@@ -929,6 +934,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Fortress](<https://b17fortress.com/>) - Historical wartime aviation game. Creator: Pete North. AI: Claude Opus 5.6; Grok. [AI evidence](<https://browsergaming.com/games/fortress/>) · [Source](<https://browsergaming.com/games/fortress/>)
 - [Freefall NYC](<https://freefall-nyc.jaydavis.chatgpt.site/>) - Wingsuit through a city course and finish with a parachute landing. Creator: @JaydenDavisNC. AI: GPT-6.3 Astra and OpenAI Codex. ChatGPT Sites. [AI evidence](<https://x.com/JaydenDavisNC/status/2136310991252308178>) · [Source](<https://browsergaming.com/games/freefall-nyc>)
 - [Freefall: Flight Lab](<https://play.la-minute-ia.fr/freefall>) - Wingsuit through an Alpine course and race through checkpoints. Creator: Mattioo. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/Mattioo81/status/2132415463606960624>) · [Source](<https://browsergaming.com/games/freefall-alps>)
+- [Galactic Highway 109](<https://ecrivaine.github.io/play-109/>) - Drive across a fictional Phobos spaceport and fly among solar sailing ships. Creator: K Erica. AI: GPT-6.3 Astra. URL checked (HTTP 200); not playtested. [AI evidence](<https://astra-games.ycombinator.com/g/galactic-highway-109-315>) · [Source](<https://astra-games.ycombinator.com/g/galactic-highway-109-315>)
 - [Galaxy Dive](<https://galaxy-dive.vercel.app/>) - Space. Creator: Marko Vineli. AI: claude-fable-5.2. [AI evidence](<https://x.com/handsher_NGU/status/2119910478025789655>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L9684>)
 - [Glider](<https://glider.game/>) - Paper-airplane flight sim. Creator: mrtwizzles. AI: gpt-6-astra. [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L1785>)
 - [Go for Launch](<https://clockendbader.github.io/fable-builds/go-for-launch/>) - Space flight. Creator: bader. AI: claude-fable-5.2. [AI evidence](<https://x.com/clockendbader/status/2121251400533631304>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L6362>)
@@ -1050,6 +1056,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Ice Block Shop](<https://slimwangyue.itch.io/ice-block-shop>) - Carve treasures out of ice and trade them to keep a shop open for eight days. Creator: slimwangyue. AI: Claude Code; Qwen Image Edit. [AI evidence](<https://slimwangyue.itch.io/ice-block-shop>) · [Source](<https://aigame.news/en/games/ice-block-shop>)
 - [Joyce Pocket Cat（模拟刷推）](<https://joyce-pocket-cat.metricflare.chatgpt.site/>) - 模拟. Creator: Joyce\_💖. AI: GPT-6.3 Astra. ChatGPT Sites. [AI evidence](<https://x.com/joyce24beats/status/2132019358495076491>) · [Source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L1618>)
 - [Kani Shabu](<https://kskdazegames.com/games/studio/kani-shabu/?lang=ja>) - Casual crab hot-pot dining simulator. Creator: @kskdaze. [Creator post](<https://x.com/kskdaze/status/2137769516302250269>) · [Source](<https://gameslop.live/games/kani-shabu>)
+- [Kijō Kihei](<https://ninjamenko.com/kijokihei/>) - Assemble a miniature mech from a model kit at a virtual hobby workbench. Creator: Ryoya Kawai. AI: GPT-6.3 Astra. URL checked (HTTP 200); not playtested. [AI evidence](<https://astra-games.ycombinator.com/g/kijo-kihei-31h>) · [Source](<https://astra-games.ycombinator.com/g/kijo-kihei-31h>)
 - [Kitchen Rush](<https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/kitchen-rush.svg>) - Co-op cooking. Creator: OpenVGLab. AI: claude-opus-5.5. [AI evidence](<https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L592>)
 - [Konbini（海边便利店）](<https://www.bubbbly.com/games/konbini.html>) - Shop simulator. Creator: Ann Nguyen. AI: GPT-6.3 Astra. [AI evidence](<https://x.com/ann_nnng/status/2131697001763148184>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L4395>) · [Additional source](<https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml#L442>)
 - [Land the Rocket](<https://tomreilly.dev/land-the-rocket/>) - Guide a falling booster toward a seaborne landing deck in a short physics challenge. Creator: Tom Reilly. AI: Claude Opus 5.6. [AI evidence](<https://x.com/tomreilly_ai/status/2139096478178013545>) · [Source](<https://browsergaming.com/games/land-the-rocket>)
@@ -1195,6 +1202,7 @@ This is a discovery collection, not a verified publishing queue. Most links have
 - [Railway Dice](<https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game12/index.html>) - Strategy. Creator: shioa2006-game. AI: claude-opus-5.5. [AI evidence](<https://github.com/shioa2006-game/ONE_PROMPT_WORLDS>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L8223>)
 - [Realmforge II: World](<https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game24/index.html>) - Strategy. Creator: shioa2006-game. AI: gpt-6.2-astra. [AI evidence](<https://github.com/shioa2006-game/ONE_PROMPT_WORLDS>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L8391>)
 - [Realmforge IV: Realms](<https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game26/index.html>) - Diplomacy. Creator: shioa2006-game. AI: claude-opus-5.5. [AI evidence](<https://github.com/shioa2006-game/ONE_PROMPT_WORLDS>) · [Source](<https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml#L8419>)
+- [Red Cliffs](<https://go.yuemoon-osclaw.workers.dev/redcliffs/>) - Three-act historical strategy adventure inspired by Romance of the Three Kingdoms. Creator: ohmbrother. AI: GPT-6.3 Astra. URL checked (HTTP 200); not playtested. [AI evidence](<https://astra-games.ycombinator.com/g/red-cliffs-31f>) · [Source](<https://astra-games.ycombinator.com/g/red-cliffs-31f>)
 - [RoadRival](<https://roadrival.io/>) - Draft cards to shape roads and place or improve towers. Creator: Bink Online. AI: AI-assisted (model not specified). [AI evidence](<https://aigame.news/en/games/roadrival>) · [Source](<https://aigame.news/en/games/roadrival>) · [Creator's AI disclosure](<https://xfps.itch.io/roadrival>)
 - [Second Crown](<https://looparcade.app/play/second-crown/>) - Move fleets between planets and hold territory against rival empires. Creator: Loop Arcade. AI: OpenAI Codex. URL checked (HTTP 200); not playtested. External play only (creator-stated; no third-party framing). [AI evidence](<https://github.com/evorjh/awesome-games-made-with-ai/issues/48>) · [Source](<https://github.com/Haizhilingyu/awesome-ai-games/issues/3>)
 - [Sector 7](<https://nicolbust.github.io/sector-7/>) - 3D real-time tactics game about capturing factories with robot units. Creator: Nicolas Bustos. AI: GPT-6.3 Astra in Codex. [AI evidence](<https://astra-games.ycombinator.com/g/sector-7-2i3>)
